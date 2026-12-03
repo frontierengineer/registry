@@ -33,12 +33,12 @@ jobs:
       pull-requests: read
     steps:
       - name: Check out the Registry at its default branch
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           path: registry
           persist-credentials: false
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: 24
 
@@ -54,7 +54,7 @@ jobs:
           node registry/pipeline/bin/pull-request.mjs --repository "$REPOSITORY" --number "$NUMBER" --head "$HEAD_COMMIT" \
             --author "$AUTHOR" --out "$RUNNER_TEMP/pull-request"
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: pull-request
           path: ${{ runner.temp }}/pull-request/
@@ -78,7 +78,7 @@ jobs:
           git clone --quiet "$SOURCE" registry
           git -C registry -c advice.detachedHead=false checkout --quiet "$COMMIT"
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: 24
 
@@ -86,7 +86,7 @@ jobs:
         working-directory: registry/pipeline
         run: npm ci --ignore-scripts --no-audit --no-fund
 
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
         with:
           name: pull-request
           path: ${{ runner.temp }}/pull-request
@@ -101,7 +101,7 @@ jobs:
             --answers "$read/answers.json" --author "$AUTHOR" --out "$RUNNER_TEMP/verdict.json"
           echo "outcome=$(node -e 'process.stdout.write(JSON.parse(require("fs").readFileSync(process.argv[1], "utf8")).outcome)' "$RUNNER_TEMP/verdict.json")" >> "$GITHUB_OUTPUT"
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: verdict
           path: ${{ runner.temp }}/verdict.json
@@ -119,17 +119,17 @@ jobs:
       # main branch's ruleset lets deploy keys through, and GitHub's own Actions
       # app cannot be named there, so the job's token alone would be refused.
       - name: Check out the Registry at its default branch
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           path: registry
           fetch-depth: 0
           ssh-key: ${{ secrets.REGISTRY_LAND_KEY }}
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: 24
 
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
         with:
           name: verdict
           path: ${{ runner.temp }}/verdict
