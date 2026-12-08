@@ -67,6 +67,17 @@
           "filesystem"
         ]
       }
+    },
+    {
+      "id": "github.com/frontierengineer/application-terminal",
+      "title": "Terminals",
+      "description": "Terminals on every worker, side by side. Start one on any worker and it opens as a tab of the deck's target, where the tabs split and tile.",
+      "color": "#2f9e6e",
+      "latest": {
+        "hash": "f88d79f357c1365b943afcf3907d83ffd000697c",
+        "listedAt": "2026-12-08T17:41:04.000Z",
+        "flags": []
+      }
     }
   ]
 }
