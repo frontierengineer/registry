@@ -1,0 +1,31 @@
+{
+  "id": "github.com/frontierengineer/application-speech",
+  "repository": "https://github.com/frontierengineer/application-speech",
+  "repositoryId": 1488888333,
+  "unpublished": false,
+  "releases": [
+    {
+      "hash": "a0d1777145fcba50bf5d8155be899c1e1bc231c4",
+      "sourceSha256": "18131b37804a34a77a08aee558a79c8c738585fa49bdcc7b3165c7726618aa6e",
+      "listedAt": "2026-12-08T19:39:32.000Z",
+      "flags": [
+        "network",
+        "processes",
+        "filesystem"
+      ],
+      "platformBuild": "a8348c989eac22102b6902ceceaf6ba50627207b",
+      "contributions": {
+        "id": "github.com/frontierengineer/application-speech",
+        "title": "Speech",
+        "color": "#f97316",
+        "description": "Speaks text aloud on your own workers, with nothing sent anywhere else: Kokoro speaks English in 28 voices. Place it on a worker in Workers, Speech; it downloads its model there the first time, about 155 MB.",
+        "worker": {
+          "speechSynthesizer": {
+            "title": "Kokoro",
+            "description": "Speaks English with Kokoro on the worker it is placed on, in 20 American and 8 British voices, a sentence at a time."
+          }
+        }
+      }
+    }
+  ]
+}

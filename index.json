@@ -69,6 +69,21 @@
       }
     },
     {
+      "id": "github.com/frontierengineer/application-speech",
+      "title": "Speech",
+      "description": "Speaks text aloud on your own workers, with nothing sent anywhere else: Kokoro speaks English in 28 voices. Place it on a worker in Workers, Speech; it downloads its model there the first time, about 155 MB.",
+      "color": "#f97316",
+      "latest": {
+        "hash": "a0d1777145fcba50bf5d8155be899c1e1bc231c4",
+        "listedAt": "2026-12-08T19:39:32.000Z",
+        "flags": [
+          "network",
+          "processes",
+          "filesystem"
+        ]
+      }
+    },
+    {
       "id": "github.com/frontierengineer/application-terminal",
       "title": "Terminals",
       "description": "Terminals on every worker, side by side. Start one on any worker and it opens as a tab of the deck's target, where the tabs split and tile.",
