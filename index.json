@@ -60,8 +60,8 @@
       "description": "Runs OpenCode as an agent on your workers. OpenCode works with its free models at once, and with your own model providers once you sign in to them on a worker.",
       "color": "#4c6ef5",
       "latest": {
-        "hash": "38b80e05c8c31f8928437e9b30a10ca62a707f88",
-        "listedAt": "2026-11-20T12:59:43.000Z",
+        "hash": "40af1653d5a384d724c78f4c67a92843b5ae5c3b",
+        "listedAt": "2026-12-08T17:43:02.000Z",
         "flags": [
           "processes",
           "filesystem"
