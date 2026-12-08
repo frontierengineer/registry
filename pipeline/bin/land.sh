@@ -9,6 +9,14 @@
 #   rejected              only checks/<hash>.json, when the listing named a
 #                         commit, so the publisher's Frontier can read why
 #
+# The verdict comes from the job that handled the publisher's repository, so
+# it is not taken on trust for what merges: once the pull request is merged in,
+# and before anything is written or run, what it brings onto the branch must
+# be exactly the one listing file the verdict names, added or replaced for a
+# listing, removed for an unpublishing, or nothing lands. The workflow runs
+# this script and record.mjs from a checkout of the Registry other than the
+# one landed into, so nothing a pull request brings is ever run.
+#
 # The Release's time is stamped once, now. Two landings that race both start
 # again from the newest main, so neither is lost and neither is serialized
 # behind a queue that could drop one.
@@ -28,9 +36,10 @@ outcome="$(node -e 'process.stdout.write(JSON.parse(require("fs").readFileSync(p
 id="$(node -e 'process.stdout.write(String(JSON.parse(require("fs").readFileSync(process.argv[1], "utf8")).id ?? ""))' "$VERDICT")"
 commit="$(node -e 'process.stdout.write(String(JSON.parse(require("fs").readFileSync(process.argv[1], "utf8")).commit ?? ""))' "$VERDICT")"
 
+listing_path="listings/${id}.json"
 case "$outcome" in
-  listed) message="List ${id} at ${commit} (#${NUMBER})" ;;
-  unpublished) message="Unpublish ${id} (#${NUMBER})" ;;
+  listed) message="List ${id} at ${commit} (#${NUMBER})"; allowed="A M" ;;
+  unpublished) message="Unpublish ${id} (#${NUMBER})"; allowed="D" ;;
   rejected) message="Record why ${commit:-the listing} was not listed (#${NUMBER})" ;;
   *) echo "nothing lands for a verdict of ${outcome}"; exit 0 ;;
 esac
@@ -43,6 +52,16 @@ for attempt in $(seq 1 "$ATTEMPTS"); do
       git merge --abort || true
       echo "the listing conflicts with ${BRANCH}: another listing of ${id} landed since this pull request was opened" >&2
       exit 3
+    fi
+    brought="$(git diff --cached --name-status --no-renames "origin/${BRANCH}")"
+    only_the_listing=false
+    for status in $allowed; do
+      if [ "$brought" = "$(printf '%s\t%s' "$status" "$listing_path")" ]; then only_the_listing=true; fi
+    done
+    if [ "$only_the_listing" != true ]; then
+      git merge --abort || true
+      printf 'nothing lands: the verdict names %s, and the pull request brings this onto %s:\n%s\n' "$listing_path" "$BRANCH" "${brought:-nothing}" >&2
+      exit 5
     fi
   fi
   node "$PIPELINE/bin/record.mjs" --root . --verdict "$VERDICT" --at "$AT"

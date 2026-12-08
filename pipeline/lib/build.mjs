@@ -3,10 +3,12 @@
 // an entry file (`.ts`, then `.tsx`) bundled by esbuild into one ES module,
 // with translations.json carried in, never type-checked. The packages are
 // installed first with `npm ci`, as the Host does, but with install scripts
-// off: the pipeline never runs a publisher's code.
+// off: the pipeline never runs a publisher's code. The publisher's own
+// `.npmrc` is removed before npm runs, so nothing in the repository reaches
+// npm's configuration: what npm does here is set by the pipeline alone.
 
 import { spawnSync } from 'node:child_process';
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync, readFileSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
 import * as esbuild from 'esbuild';
 
@@ -61,6 +63,7 @@ const located = (message) => (message.location ? `${message.location.file}:${mes
  *  JavaScript of each, for the scan) or { problem } in the compiler's words. */
 export async function buildApplication(sourcePath) {
   if (existsSync(join(sourcePath, 'package.json'))) {
+    rmSync(join(sourcePath, '.npmrc'), { recursive: true, force: true });
     const installed = spawnSync('npm', ['ci', '--ignore-scripts', '--no-audit', '--no-fund', '--loglevel=error'], { cwd: sourcePath, encoding: 'utf8', env: { ...process.env, npm_config_ignore_scripts: 'true' } });
     if (installed.status !== 0) return { problem: `npm ci failed: ${(installed.stderr || installed.stdout || '').trim().split('\n').slice(0, SHOWN_ERRORS).join(' ')}` };
   }

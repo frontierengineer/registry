@@ -296,3 +296,24 @@ test('the index holds only what Browse shows, however much a Release contributes
   assert.deepEqual(read(root, `applications/${NOTES}.json`).releases[0].contributions.surface.panels, panels, 'the Application file keeps every contribution');
   assert.ok(readFileSync(join(root, 'index.json')).length < 1024, 'the index does not grow with what a Release contributes');
 });
+
+test('a publisher\'s .npmrc never reaches npm: one that would refuse the install is removed before npm ci runs', async () => {
+  const { buildApplication } = await import('../lib/build.mjs');
+  const engines = '{ "name": "notes", "version": "1.0.0", "private": true, "engines": { "node": "<1" } }\n';
+  const strict = 'engine-strict=true\n';
+  const source = mkdtempSync(join(tmpdir(), 'registry-npmrc-'));
+  writeFileSync(join(source, 'package.json'), engines);
+  writeFileSync(join(source, 'package-lock.json'), EMPTY_LOCK);
+  writeFileSync(join(source, '.npmrc'), strict);
+
+  // The probe: honoured, this .npmrc makes npm ci refuse the install.
+  const control = mkdtempSync(join(tmpdir(), 'registry-npmrc-control-'));
+  for (const [name, text] of [['package.json', engines], ['package-lock.json', EMPTY_LOCK], ['.npmrc', strict]]) writeFileSync(join(control, name), text);
+  const honoured = spawnSync('npm', ['ci', '--ignore-scripts', '--no-audit', '--no-fund', '--loglevel=error'], { cwd: control, encoding: 'utf8' });
+  assert.notEqual(honoured.status, 0, 'the probe .npmrc changes what npm does when it is read');
+  assert.match(`${honoured.stderr}${honoured.stdout}`, /EBADENGINE|engine/i);
+
+  const built = await buildApplication(source);
+  assert.equal(built.problem, undefined, built.problem);
+  assert.equal(existsSync(join(source, '.npmrc')), false);
+});
