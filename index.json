@@ -41,6 +41,20 @@
       }
     },
     {
+      "id": "github.com/frontierengineer/application-git-provisioner",
+      "title": "Git provisioner",
+      "description": "Makes each git workspace's slots worktrees of its repository on a worker, gives each session a branch of its own, keeps its uncommitted work when it releases its worktree, and shows what changed in each worktree to review, commit or discard.",
+      "color": "#e8590c",
+      "latest": {
+        "hash": "ed2a94a4fe15bf314d0fe3139b8b3c466f4235df",
+        "listedAt": "2026-12-08T17:59:12.000Z",
+        "flags": [
+          "processes",
+          "filesystem"
+        ]
+      }
+    },
+    {
       "id": "github.com/frontierengineer/application-opencode",
       "title": "OpenCode",
       "description": "Runs OpenCode as an agent on your workers. OpenCode works with its free models at once, and with your own model providers once you sign in to them on a worker.",
