@@ -78,6 +78,21 @@
         "listedAt": "2026-12-08T17:41:04.000Z",
         "flags": []
       }
+    },
+    {
+      "id": "github.com/frontierengineer/application-transcription",
+      "title": "Transcription",
+      "description": "Transcribes what is said into a surface's microphone on your own workers, with nothing sent anywhere else: Whisper distil-large-v3 hears English. Place it on a worker in Workers, Speech; it downloads its model there the first time, about 1 GB.",
+      "color": "#0ea5e9",
+      "latest": {
+        "hash": "245279f6e726cd6ecb8dd6bd5ff898dc65c71fe6",
+        "listedAt": "2026-12-08T19:39:24.000Z",
+        "flags": [
+          "network",
+          "processes",
+          "filesystem"
+        ]
+      }
     }
   ]
 }
