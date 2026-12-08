@@ -1,0 +1,7 @@
+{
+  "repository": "https://github.com/frontierengineer/application-git-worktrees",
+  "commitHash": "605230434dc908d27e90abf4a2ad7fe212f8cb6d",
+  "outcome": "rejected",
+  "reason": "everything a Release publishes stays, and against 4e90ad3607a4047b54bed23bfa230d25243660b6 its workspace provisioner removes the field \"remote\". Keep the old beside the new, under a new id",
+  "checkedAt": "2026-12-08T17:43:02.000Z"
+}
