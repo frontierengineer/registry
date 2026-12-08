@@ -202,6 +202,52 @@ test('dry run of the workflow: a refused commit is checked again when its pull r
   assert.equal(read(second.published, `checks/${release}.json`).outcome, 'listed');
 });
 
+/** Runs land.sh on a verdict written as given, from this repository's
+ *  pipeline, as the workflow's land job does from its own checkout. */
+function landVerdict(remote, number, head, verdict) {
+  const scratch = mkdtempSync(join(remote.base, 'temp-'));
+  writeFileSync(join(scratch, 'verdict.json'), JSON.stringify(verdict));
+  return spawnSync('bash', [join(PIPELINE, 'bin', 'land.sh'), join(scratch, 'verdict.json'), String(number), head, 'main'], { cwd: remote.runner(number), encoding: 'utf8' });
+}
+
+const mainOf = (remote) => git(['rev-parse', 'main'], remote.origin);
+const listedVerdict = (id, commit) => ({ outcome: 'listed', id, repository: `https://${id}`, cloneUrl: `https://${id}.git`, repositoryId: 4242, commit, sourceSha256: 'a'.repeat(64), flags: [], contributions: { id } });
+
+test('a verdict is not trusted for what merges: a pull request bringing anything but the one listing it names lands nothing, whatever the verdict says', () => {
+  const remote = registryRemote();
+  const listing = (id) => `${JSON.stringify({ id, repository: `https://${id}`, commit: 'b'.repeat(40) })}\n`;
+
+  const cases = [
+    ['the pipeline beside the listing', 21, { [`listings/${NOTES}.json`]: listing(NOTES), 'pipeline/bin/record.mjs': 'process.exit(0);\n' }, listedVerdict(NOTES, 'b'.repeat(40))],
+    ['the workflow beside the listing', 22, { [`listings/${NOTES}.json`]: listing(NOTES), '.github/workflows/listing.yml': 'name: x\n' }, listedVerdict(NOTES, 'b'.repeat(40))],
+    ['another Application\'s listing', 23, { 'listings/github.com/acme/other.json': listing('github.com/acme/other') }, listedVerdict(NOTES, 'b'.repeat(40))],
+    ['a listing added under an unpublishing', 24, { [`listings/${NOTES}.json`]: listing(NOTES) }, { outcome: 'unpublished', id: NOTES }],
+    ['the blocklist alone', 25, { 'blocklist.json': '{"applications":[],"releases":[],"publishers":[]}\n' }, listedVerdict(NOTES, 'b'.repeat(40))],
+  ];
+  for (const [what, number, files, verdict] of cases) {
+    const before = mainOf(remote);
+    const head = remote.pullRequest(number, files);
+    const landed = landVerdict(remote, number, head, verdict);
+    assert.equal(landed.status, 5, `${what}: ${landed.stderr}`);
+    assert.match(landed.stderr, /nothing lands: the verdict names listings\//, what);
+    assert.equal(mainOf(remote), before, `${what}: main is unchanged`);
+  }
+});
+
+test('a listing replacing the one on main lands, as the one listing file it changes', () => {
+  const remote = registryRemote();
+  const listing = (commit) => `${JSON.stringify({ id: NOTES, repository: 'https://github.com/acme/notes', commit })}\n`;
+  const first = remote.pullRequest(31, { [`listings/${NOTES}.json`]: listing('c'.repeat(40)) });
+  assert.equal(landVerdict(remote, 31, first, listedVerdict(NOTES, 'c'.repeat(40))).status, 0);
+  const second = remote.pullRequest(32, { [`listings/${NOTES}.json`]: listing('d'.repeat(40)) });
+  const landed = landVerdict(remote, 32, second, listedVerdict(NOTES, 'd'.repeat(40)));
+  assert.equal(landed.status, 0, landed.stderr);
+  const published = mkdtempSync(join(remote.base, 'published-'));
+  git(['clone', '-q', remote.origin, published], remote.base);
+  assert.equal(read(published, `listings/${NOTES}.json`).commit, 'd'.repeat(40));
+  assert.deepEqual(read(published, `applications/${NOTES}.json`).releases.map(({ hash }) => hash), ['c'.repeat(40), 'd'.repeat(40)]);
+});
+
 test('the read and land jobs install no packages, so what they run loads without them', () => {
   const bare = mkdtempSync(join(tmpdir(), 'registry-bare-'));
   cpSync(join(PIPELINE, 'bin'), join(bare, 'bin'), { recursive: true });

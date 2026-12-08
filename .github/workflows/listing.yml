@@ -115,10 +115,19 @@ jobs:
       contents: write
       pull-requests: write
     steps:
+      # The pipeline that lands runs from this checkout of the default branch,
+      # which holds no credentials and is never merged into, so nothing a pull
+      # request brings is run in the job that holds the deploy key.
+      - name: Check out the Registry's pipeline at its default branch, with no credentials
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          path: pipeline-source
+          persist-credentials: false
+
       # The landing commit is pushed with the REGISTRY_LAND_KEY deploy key: the
       # main branch's ruleset lets deploy keys through, and GitHub's own Actions
       # app cannot be named there, so the job's token alone would be refused.
-      - name: Check out the Registry at its default branch
+      - name: Check out the Registry at its default branch, to land into
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           path: registry
@@ -146,14 +155,15 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git fetch --quiet --no-tags origin "+refs/pull/${NUMBER}/head:refs/remotes/pull/head"
           test "$(git rev-parse refs/remotes/pull/head)" = "$HEAD_COMMIT"
-          landed="$(bash pipeline/bin/land.sh "$RUNNER_TEMP/verdict/verdict.json" "$NUMBER" "$HEAD_COMMIT" "$BRANCH" | tail -n 1)"
+          landed="$(bash "$GITHUB_WORKSPACE/pipeline-source/pipeline/bin/land.sh" "$RUNNER_TEMP/verdict/verdict.json" "$NUMBER" "$HEAD_COMMIT" "$BRANCH" | tail -n 1)"
           echo "landed=${landed}" >> "$GITHUB_OUTPUT"
 
       - name: Tell the publisher
         if: always() && steps.land.outcome != 'skipped'
-        working-directory: registry
+        working-directory: pipeline-source
         env:
           GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
           NUMBER: ${{ github.event.pull_request.number }}
           OUTCOME: ${{ needs.check.outputs.outcome }}
           LANDED: ${{ steps.land.outputs.landed }}

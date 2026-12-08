@@ -42,6 +42,7 @@ A Release is a commit and nothing else. It has no version number: when the Regis
 2. **The pipeline checks it.** It reads the pull request as data, then clones, scans and builds the commit without running any of it. See [What the pipeline checks](#what-the-pipeline-checks).
 3. **It lands or it is refused.**
    - **When every check passes,** the pipeline merges the pull request. In the same commit it writes the new Release into `applications/<id>.json`, `index.json` and `checks/<hash>.json`, and that moment is the Release's time. It comments on the pull request with any flags the scan raised. Installs see the Release within about ten minutes: GitHub caches the file for about five minutes, and each Host keeps it for five more.
+   - **Whatever the checks say,** nothing lands unless merging the pull request brings exactly its one listing file onto `main`: the job that lands holds the deploy key, so it checks that itself rather than trusting the job that handled the Application's code, and it runs the pipeline from a checkout the pull request is never merged into.
    - **When a check fails,** the pipeline writes the reason to `checks/<hash>.json`, where you or your Agent can read it. It also comments the reason on the pull request and closes it. Fix the problem, push it, then open the listing pull request again with the new commit.
 
 Every later Release goes the same way: a new pull request replaces your listing file with the new commit.
@@ -85,7 +86,7 @@ The checks run in this order, and the first one that fails refuses the listing a
     - Every package resolves from `https://registry.npmjs.org/` with an integrity hash.
 11. **No secrets.** No private key and no known token format (GitHub, AWS, Anthropic, OpenAI, Google, Slack, Stripe, npm) appears in any text file. If one did, it is already public, so revoke it before you publish again.
 12. **It builds.** The pipeline builds the Application exactly as the Host does:
-    - `npm ci`, with install scripts off;
+    - `npm ci`, with install scripts off and the repository's own `.npmrc` removed first;
     - esbuild bundles each `host`, `worker` and `surface` entry with the Host's options;
     - `translations.json` must be complete.
 
