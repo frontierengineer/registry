@@ -18,8 +18,8 @@
       "description": "Runs Claude Code as an agent on your workers, through its Agent Client Protocol adapter. Claude Code needs a Claude subscription or an Anthropic API key, signed in on each worker.",
       "color": "#d97757",
       "latest": {
-        "hash": "6557882068212299f3a0c1bf5454e029f45ed8b9",
-        "listedAt": "2026-11-20T12:58:46.000Z",
+        "hash": "00374fd5842a260fd20e52d617e42f361101f8c7",
+        "listedAt": "2026-12-08T17:43:23.000Z",
         "flags": [
           "processes",
           "filesystem"
