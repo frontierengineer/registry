@@ -109,6 +109,48 @@
           }
         }
       }
+    },
+    {
+      "hash": "6f2ff8d34a0b9931823d5199a2fda39ef8de596a",
+      "sourceSha256": "69e98d1a21d276e763e56fc8d679b6b69fa2a8b0c17b4d37c5774a3e65fb1ee9",
+      "listedAt": "2026-12-14T07:53:50.000Z",
+      "flags": [
+        "network",
+        "processes",
+        "filesystem",
+        "dynamic code"
+      ],
+      "platformBuild": "fc97067a11431895ca178d04d4da8fc1d505dada",
+      "contributions": {
+        "id": "github.com/frontierengineer/application-speech",
+        "title": "Speech",
+        "color": "#f97316",
+        "description": "Speaks text aloud on your own workers, with nothing sent anywhere else: Kokoro speaks English in 28 voices, with a choice of models. Choose it in the Speech tab of Settings; it downloads its model to the worker it runs on the first time, about 366 MB, or 155 MB for the smaller one.",
+        "surface": {
+          "panels": [
+            {
+              "id": "activity",
+              "title": "Speech activity",
+              "description": "What Kokoro does on each worker it runs on, as it speaks: each utterance's text, pieces, renders and audio, timed from its start, with how soon its first audio came and any step slow enough to be heard.",
+              "icon": [
+                {
+                  "d": "M3 12h2M7 8v8M11 5v14M15 9v6M19 11v2",
+                  "kind": "outline"
+                }
+              ],
+              "minWidth": 320,
+              "minHeight": 240
+            }
+          ],
+          "configuration": {}
+        },
+        "worker": {
+          "speechSynthesizer": {
+            "title": "Kokoro",
+            "description": "Speaks English with Kokoro on the worker it runs on, in 20 American and 8 British voices, a sentence at a time, with the model chosen on Speech's configuration view."
+          }
+        }
+      }
     }
   ]
 }
