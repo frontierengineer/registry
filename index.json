@@ -90,8 +90,8 @@
       "description": "Terminals on every worker, side by side. Start one on any worker and it opens as a tab of the deck's target, where the tabs split and tile.",
       "color": "#2f9e6e",
       "latest": {
-        "hash": "8ac80259331ca10b369e56d2fbb251e042530974",
-        "listedAt": "2026-12-14T03:49:45.000Z",
+        "hash": "80262a0f6b0f7ce64a2330c4645034d612c9d7ee",
+        "listedAt": "2026-12-14T07:53:52.000Z",
         "flags": []
       }
     },
