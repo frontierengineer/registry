@@ -121,6 +121,60 @@
           }
         }
       }
+    },
+    {
+      "hash": "c2c901c3bb70440db0a748e599e4aa26799dd348",
+      "sourceSha256": "8a756f6faaf00f405ed8247a46bc2f6d4d4910261cf3f300fac244af28ee05f7",
+      "listedAt": "2026-12-14T07:54:03.000Z",
+      "flags": [
+        "network",
+        "processes",
+        "filesystem"
+      ],
+      "platformBuild": "fc97067a11431895ca178d04d4da8fc1d505dada",
+      "contributions": {
+        "id": "github.com/frontierengineer/application-transcription",
+        "title": "Transcription",
+        "color": "#0ea5e9",
+        "description": "Transcribes what is said into a surface's microphone on your own workers, with nothing sent anywhere else: Whisper base.en hears English by default, and Whisper small.en, Whisper distil-large-v3, Moonshine base and Parakeet TDT 0.6B v2 can be chosen instead. Choose it in the Speech tab of Settings; it downloads its model to the worker it runs on the first time, about 160 MB for Whisper base.en.",
+        "surface": {
+          "panels": [
+            {
+              "id": "activity",
+              "title": "Transcription activity",
+              "description": "What Transcription hears on each worker, as it happens: speech starting and ending, each partial and final text, what waits its turn, the time from the end of speech to its final text, any failure, and getting its model ready.",
+              "icon": [
+                {
+                  "d": "M3 12h4l3-8 4 16 3-8h4",
+                  "kind": "outline"
+                }
+              ],
+              "minWidth": 320,
+              "minHeight": 240
+            },
+            {
+              "id": "decoding",
+              "title": "Transcription decoding",
+              "description": "The steady stream behind Transcription on each worker: the audio arriving, summed up once a second, and each decode of it with how long it took and its real-time factor.",
+              "icon": [
+                {
+                  "d": "M3 17.5a9 9 0 0 1 18 0M12 17.5l4-6",
+                  "kind": "outline"
+                }
+              ],
+              "minWidth": 320,
+              "minHeight": 240
+            }
+          ],
+          "configuration": {}
+        },
+        "worker": {
+          "speechTranscriber": {
+            "title": "Transcription",
+            "description": "Transcribes English on the worker it runs on, with the model chosen on Transcription's configuration view, Whisper base.en by default, settling each thing said once you pause."
+          }
+        }
+      }
     }
   ]
 }
