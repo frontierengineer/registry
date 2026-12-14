@@ -96,7 +96,7 @@ test('dry run: a listing pull request is checked, listed, replaced, refused and 
     members: { acme: ['ada'] },
   };
   const github = fakeGitHub(known);
-  const check = (changes, text, author = 'ada') => checkListing({ root, changes, listingText: text, author, github, cloneUrlFor: repos.cloneUrlFor, archiveFor: repos.archiveFor });
+  const check = (changes, text, author = 'ada') => checkListing({ root, changes, listingText: text, author, github, cloneUrlFor: repos.cloneUrlFor, archiveFor: repos.archiveFor, breakingRefused: true });
 
   const first = repos.commit('acme', 'notes', notesFiles());
   const listed = await check(added(NOTES), listingText(NOTES, 'git@github.com:acme/notes.git', first));
@@ -173,6 +173,42 @@ test('dry run: a listing pull request is checked, listed, replaced, refused and 
   assert.equal(read(root, `applications/${NOTES}.json`).unpublished, false);
   assert.deepEqual(read(root, `applications/${NOTES}.json`).releases.map(({ hash, listedAt }) => [hash, listedAt]), [[first, '2026-11-19T10:00:00.000Z'], [second, '2026-11-19T11:00:00.000Z']]);
   assert.equal(existsSync(join(root, 'listings')), true);
+});
+
+test('a Release that breaks what was published is listed and what it breaks is said, or refused where the Registry refuses breaks', async () => {
+  const root = emptyRegistry();
+  const repos = repositories();
+  const github = fakeGitHub({ repositories: { 'acme/notes': { owner: 'acme', type: 'Organization' } }, members: { acme: ['ada'] } });
+  const check = (changes, commit, more = {}) => checkListing({ root, changes, listingText: listingText(NOTES, 'https://github.com/acme/notes', commit), author: 'ada', github, cloneUrlFor: repos.cloneUrlFor, archiveFor: repos.archiveFor, ...more });
+  const said = (verdict) => {
+    const place = mkdtempSync(join(tmpdir(), 'registry-say-'));
+    try {
+      writeFileSync(join(place, 'verdict.json'), JSON.stringify(verdict));
+      return spawnSync(process.execPath, [new URL('../bin/say.mjs', import.meta.url).pathname, '--verdict', join(place, 'verdict.json')], { encoding: 'utf8' }).stdout;
+    } finally {
+      rmSync(place, { recursive: true, force: true });
+    }
+  };
+
+  const first = await check(added(NOTES), repos.commit('acme', 'notes', notesFiles()));
+  assert.equal(first.outcome, 'listed', first.reason);
+  assert.deepEqual(first.breaks, []);
+  assert.doesNotMatch(said(first), /breaks/);
+  recordVerdict(root, first, '2026-11-19T10:00:00.000Z');
+
+  const breaking = repos.commit('acme', 'notes', notesFiles({ 'contributions.json': contributionsText(NOTES, { host: { methods: [{ id: 'list-notes', title: 'List notes', description: 'Lists the notes.' }] } }) }));
+  const refused = await check(replaced(NOTES), breaking, { breakingRefused: true });
+  assert.equal(refused.outcome, 'rejected');
+  assert.match(refused.reason, /everything a Release publishes stays, and against [0-9a-f]{40} it removes the action "create-note"/);
+
+  const listed = await check(replaced(NOTES), breaking, { breakingRefused: false });
+  assert.equal(listed.outcome, 'listed', listed.reason);
+  assert.deepEqual(listed.breaks, ['it removes the action "create-note"']);
+  assert.match(said(listed), /It breaks what the Release before it published, .*: it removes the action "create-note"\./);
+  recordVerdict(root, listed, '2026-11-19T11:00:00.000Z');
+  const releases = read(root, `applications/${NOTES}.json`).releases;
+  assert.deepEqual(releases.map(({ hash }) => hash), [first.commit, breaking]);
+  assert.deepEqual(Object.keys(releases[1]), ['hash', 'sourceSha256', 'listedAt', 'flags', 'platformBuild', 'contributions'], 'the record keeps the shape the Host reads');
 });
 
 const SOURCE_DIGEST_VECTOR = {

@@ -4,8 +4,14 @@
 // removing one, renaming it (a removal beside an addition) or changing its
 // type breaks a caller, and so does a field that a caller could leave out
 // before and now must fill in.
+//
+// While Frontier is in alpha a Release may break what was published: the
+// pipeline says what it breaks on the pull request, and lists it. Making
+// BREAKING_REFUSED true refuses such a Release instead.
 
 import { isObject } from './contributions.mjs';
+
+export const BREAKING_REFUSED = false;
 
 const PLURAL = [
   ['surface', 'actions', 'action'],

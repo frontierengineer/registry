@@ -11,6 +11,7 @@ const lines = [];
 if (verdict.outcome === 'listed') {
   lines.push(`Listed **${verdict.id}** at \`${verdict.commit}\`.`);
   lines.push('', verdict.flags.length === 0 ? 'The scan raised no flags.' : `The scan flags it, and the install prompt shows each flag: ${verdict.flags.map((flag) => `*${flag}*`).join(', ')}.`);
+  if (verdict.breaks?.length > 0) lines.push('', `It breaks what the Release before it published, which the Registry allows while Frontier is in alpha: ${verdict.breaks.join('; ')}.`);
   if (values.commit) lines.push('', `Recorded in ${values.commit}. Hosts see it within ten minutes, as GitHub and each Host refresh what they hold.`);
 } else if (verdict.outcome === 'unpublished') {
   lines.push(`Unpublished **${verdict.id}**: it leaves Browse and new installs. Every Release it had stays recorded, so installs that run one keep it.`);

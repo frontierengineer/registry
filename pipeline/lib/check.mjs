@@ -4,7 +4,8 @@
 // repository is untrusted code that is cloned, scanned and built, never run.
 //
 // The verdict is one of:
-//   { outcome: 'listed', id, repository, cloneUrl, repositoryId, commit, sourceSha256, flags, contributions }
+//   { outcome: 'listed', id, repository, cloneUrl, repositoryId, commit, sourceSha256, flags, contributions, breaks }
+//       (breaks: what it breaks of the Release before it, each in words)
 //   { outcome: 'unpublished', id }
 //   { outcome: 'rejected', id, repository, commit, reason }   (id, repository and commit '' when the listing never named them)
 
@@ -13,7 +14,7 @@ import { mkdtempSync, readFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { liveArchive, sourceSha256Of } from './source.mjs';
-import { breakingChanges } from './breaking.mjs';
+import { BREAKING_REFUSED, breakingChanges } from './breaking.mjs';
 import { buildApplication } from './build.mjs';
 import { CONTRIBUTIONS_FILE, contributionsOf } from './contributions.mjs';
 import { cloneUrlOf, gitHubPartsOf } from './identity.mjs';
@@ -75,8 +76,9 @@ function treeOf(source, commit) {
  *   github       the GitHub answers (lib/github.mjs)
  *   cloneUrlFor  the URL to clone an id's repository from; the anonymous HTTPS URL on GitHub
  *   archiveFor   downloads a source archive by its URL (lib/source.mjs); GitHub's codeload
+ *   breakingRefused  whether a Release that breaks what was published is refused; BREAKING_REFUSED (lib/breaking.mjs)
  */
-export async function checkListing({ root, changes, listingText, author, github, cloneUrlFor = (parts) => cloneUrlOf(parts), archiveFor = liveArchive }) {
+export async function checkListing({ root, changes, listingText, author, github, cloneUrlFor = (parts) => cloneUrlOf(parts), archiveFor = liveArchive, breakingRefused = BREAKING_REFUSED }) {
   const change = listingChangeOf(changes);
   if (change.problem !== undefined) return rejected(change.problem);
   const existing = readJson(root, applicationPath(change.id));
@@ -136,9 +138,9 @@ export async function checkListing({ root, changes, listingText, author, github,
     if (contributions.id !== listing.id) return rejected(`its ${CONTRIBUTIONS_FILE} declares the id ${contributions.id}, and it is published as ${listing.id}; the id is its repository's`, listing);
 
     const last = previous[previous.length - 1];
-    if (last !== undefined && again === undefined) {
-      const broken = breakingChanges(last.contributions ?? {}, contributions);
-      if (broken.length > 0) return rejected(`everything a Release publishes stays, and against ${last.hash} ${broken.join('; ')}. Keep the old beside the new, under a new id`, listing);
+    const breaks = last !== undefined && again === undefined ? breakingChanges(last.contributions ?? {}, contributions) : [];
+    if (breakingRefused && breaks.length > 0) {
+      return rejected(`everything a Release publishes stays, and against ${last.hash} ${breaks.join('; ')}. Keep the old beside the new, under a new id`, listing);
     }
 
     const readIfThere = (path) => (tree.some((entry) => entry.path === path) ? readFileSync(join(source, path), 'utf8') : null);
@@ -159,7 +161,7 @@ export async function checkListing({ root, changes, listingText, author, github,
     const archive = await sourceSha256Of(listing.id, listing.commit, archiveFor);
     if (archive.problem !== undefined) return archive.refused ? rejected(archive.problem, listing) : { outcome: 'unavailable', reason: archive.problem };
 
-    return { outcome: 'listed', id: listing.id, repository: listing.repository, cloneUrl: cloneUrlOf(parts), repositoryId: owned.repositoryId, commit: listing.commit, sourceSha256: archive.sha256, flags: flagsOf(built.bundles), contributions };
+    return { outcome: 'listed', id: listing.id, repository: listing.repository, cloneUrl: cloneUrlOf(parts), repositoryId: owned.repositoryId, commit: listing.commit, sourceSha256: archive.sha256, flags: flagsOf(built.bundles), contributions, breaks };
   } finally {
     rmSync(place.directory, { recursive: true, force: true });
   }

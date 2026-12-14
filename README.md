@@ -71,7 +71,7 @@ The checks run in this order, and the first one that fails refuses the listing a
 8. **A sound Application.**
    - Its files come to at most 25 MiB, with no submodules.
    - `contributions.json` sits at its root, is at most 256 KiB, is valid as Frontier reads it, and declares the listing's id.
-9. **Nothing published is broken.** Against the previous Release, nothing it published is removed, renamed or retyped. That covers:
+9. **What it breaks is said.** While Frontier is in alpha, a Release may break what the Release before it published: the pipeline lists it, and its comment on the pull request says what it breaks. `BREAKING_REFUSED` in `pipeline/lib/breaking.mjs` makes the pipeline refuse such a Release instead. Against the previous Release, removing, renaming or retyping any of these is a break:
    - every action, option source, modal, badge, method and workload by id;
    - every input field of an action, and every option of its runtime or configuration field of its workspace provisioner, by key and type;
    - each singular contribution it had;
@@ -80,7 +80,7 @@ The checks run in this order, and the first one that fails refuses the listing a
 
    Only the Contributions File is compared. Keeping what a method answers the same is its author's job.
 
-   A field a caller could leave out must not become required, and a new field must not be required. A change that would break a caller is a new action or method under a new id, kept beside the old one.
+   A field a caller could leave out that becomes required is a break, and so is a new required field. To break no caller, add a new action or method under a new id and keep the old one beside it.
 10. **Its packages are as the Platform installs them.**
     - `package.json` comes with `package-lock.json`, or neither is there.
     - Every package resolves from `https://registry.npmjs.org/` with an integrity hash.
