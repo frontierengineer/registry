@@ -29,11 +29,11 @@
     {
       "id": "github.com/frontierengineer/application-directory-workspaces",
       "title": "Directories",
-      "description": "Makes a plain directory on a worker a workspace, shared by every session at once or worked in by one session at a time.",
+      "description": "Lets sessions work in any directory on a worker, one session at a time or every session at once.",
       "color": "#2f9e44",
       "latest": {
-        "hash": "2a11ae53da1efdddd5c60dd3773f590b4dee549f",
-        "listedAt": "2026-12-14T04:11:26.000Z",
+        "hash": "6f2cc566dae89977866611b36535f7973ecd317d",
+        "listedAt": "2026-12-14T07:53:58.000Z",
         "flags": [
           "processes",
           "filesystem"

@@ -85,6 +85,32 @@
           }
         }
       }
+    },
+    {
+      "hash": "6f2cc566dae89977866611b36535f7973ecd317d",
+      "sourceSha256": "81f86023922d1b45fc50378b674dcff8ec28e3cd1b53f2c91be5801a2b84f847",
+      "listedAt": "2026-12-14T07:53:58.000Z",
+      "flags": [
+        "processes",
+        "filesystem"
+      ],
+      "platformBuild": "fc97067a11431895ca178d04d4da8fc1d505dada",
+      "contributions": {
+        "id": "github.com/frontierengineer/application-directory-workspaces",
+        "title": "Directories",
+        "color": "#2f9e44",
+        "description": "Lets sessions work in any directory on a worker, one session at a time or every session at once.",
+        "worker": {
+          "workspaceProvisioner": {
+            "slots": {
+              "default": 1,
+              "fixed": true,
+              "unlimited": true,
+              "note": "Every session works in the directory itself, not in a copy of it."
+            }
+          }
+        }
+      }
     }
   ]
 }
