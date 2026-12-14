@@ -97,11 +97,11 @@
     {
       "id": "github.com/frontierengineer/application-transcription",
       "title": "Transcription",
-      "description": "Transcribes what is said into a surface's microphone on your own workers, with nothing sent anywhere else: Whisper base.en hears English by default, and Whisper small.en, Whisper distil-large-v3, Moonshine base and Parakeet TDT 0.6B v2 can be chosen instead. Place it on a worker in Workers, Speech; it downloads its model there the first time, about 160 MB for Whisper base.en.",
+      "description": "Transcribes what is said into a surface's microphone on your own workers, with nothing sent anywhere else: Whisper base.en hears English by default, and Whisper small.en, Whisper distil-large-v3, Moonshine base and Parakeet TDT 0.6B v2 can be chosen instead. Place it on a worker in the Speech tab of Settings; it downloads its model there the first time, about 160 MB for Whisper base.en.",
       "color": "#0ea5e9",
       "latest": {
-        "hash": "36218e1d3d848af438873d0a09e637bb6cd54ae7",
-        "listedAt": "2026-12-10T00:28:54.000Z",
+        "hash": "ce8c7f0e28e260b125daaf188de781f48ebb1d39",
+        "listedAt": "2026-12-14T03:49:40.000Z",
         "flags": [
           "network",
           "processes",
