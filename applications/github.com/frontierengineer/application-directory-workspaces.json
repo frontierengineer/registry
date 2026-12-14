@@ -49,6 +49,42 @@
           }
         }
       }
+    },
+    {
+      "hash": "2a11ae53da1efdddd5c60dd3773f590b4dee549f",
+      "sourceSha256": "47ee5013e78ba854b750506a6d20886b35f51a8aab5b3960724486d5c9e4c382",
+      "listedAt": "2026-12-14T04:11:26.000Z",
+      "flags": [
+        "processes",
+        "filesystem"
+      ],
+      "platformBuild": "5050df76a26d212bce11b7e749eedb6bd2fbeadb",
+      "contributions": {
+        "id": "github.com/frontierengineer/application-directory-workspaces",
+        "title": "Directories",
+        "color": "#2f9e44",
+        "description": "Makes a plain directory on a worker a workspace, shared by every session at once or worked in by one session at a time.",
+        "worker": {
+          "workspaceProvisioner": {
+            "configuration": [
+              {
+                "type": "text",
+                "key": "directory",
+                "label": "Directory",
+                "description": "The directory on this worker sessions work in, as an absolute path or starting with ~/. It is made if it is not there, and never deleted.",
+                "required": true,
+                "placeholder": "~/projects/notes"
+              }
+            ],
+            "slots": {
+              "default": 1,
+              "fixed": true,
+              "unlimited": true,
+              "note": "With no limit the directory is shared: every session works in it at once. Otherwise it is single: one session works in it at a time."
+            }
+          }
+        }
+      }
     }
   ]
 }

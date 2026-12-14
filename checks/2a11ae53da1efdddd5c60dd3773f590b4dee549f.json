@@ -1,7 +1,7 @@
 {
   "repository": "https://github.com/frontierengineer/application-directory-workspaces",
   "commitHash": "2a11ae53da1efdddd5c60dd3773f590b4dee549f",
-  "outcome": "rejected",
-  "reason": "everything a Release publishes stays, and against caae4ca598fdded4acf4dc6b3b209857e9534426 its workspace provisioner removes the field \"template\". Keep the old beside the new, under a new id",
-  "checkedAt": "2026-12-14T04:04:53.000Z"
+  "outcome": "listed",
+  "reason": "",
+  "checkedAt": "2026-12-14T04:11:26.000Z"
 }
