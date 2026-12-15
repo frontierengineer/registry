@@ -1,0 +1,145 @@
+{
+  "id": "github.com/frontierengineer/application-live-wall",
+  "repository": "https://github.com/frontierengineer/application-live-wall",
+  "repositoryId": 1497352370,
+  "unpublished": false,
+  "releases": [
+    {
+      "hash": "355c76d53144b20ed4121fb2af97ff6ec8d4c40d",
+      "sourceSha256": "49326677beff1171628235794d2b536ce564cecc3f598e04c0d93fc56f1bc7b9",
+      "listedAt": "2026-12-15T06:19:05.000Z",
+      "flags": [
+        "processes"
+      ],
+      "platformBuild": "fc97067a11431895ca178d04d4da8fc1d505dada",
+      "contributions": {
+        "id": "github.com/frontierengineer/application-live-wall",
+        "title": "Live Wall",
+        "color": "#8b5cf6",
+        "description": "One wall, the same on every screen. Move a tile on one computer and it moves on the others as you do it. No account is needed: a device joins with a code.",
+        "surface": {
+          "panels": [
+            {
+              "id": "wall",
+              "title": "Live Wall",
+              "description": "Tiles to drag, color and write on, the same on every screen at once",
+              "icon": [
+                {
+                  "d": "M4 4h7v9H4z",
+                  "kind": "outline"
+                },
+                {
+                  "d": "M14 4h6v5h-6z",
+                  "kind": "outline"
+                },
+                {
+                  "d": "M14 12h6v8h-6z",
+                  "kind": "outline"
+                },
+                {
+                  "d": "M4 16h7v4H4z",
+                  "kind": "solid"
+                }
+              ],
+              "minWidth": 280,
+              "minHeight": 380
+            }
+          ],
+          "deckPresets": [
+            {
+              "id": "live-wall",
+              "title": "Live Wall",
+              "description": "The wall alone, filling the deck. Show it on two screens and move a tile.",
+              "layout": {
+                "stack": [
+                  "wall"
+                ]
+              }
+            }
+          ],
+          "actions": [
+            {
+              "id": "put-message",
+              "title": "Put a message on the wall",
+              "description": "Puts a new tile with the given message on Live Wall, in free space, at once on every screen that shows the wall. The message is plain text of at most 140 characters.",
+              "input": [
+                {
+                  "type": "text",
+                  "key": "message",
+                  "label": "Message",
+                  "description": "At most 140 characters.",
+                  "required": true
+                },
+                {
+                  "type": "select",
+                  "key": "color",
+                  "label": "Color",
+                  "noneLabel": "Any",
+                  "choices": [
+                    {
+                      "value": "teal",
+                      "label": "Teal"
+                    },
+                    {
+                      "value": "orange",
+                      "label": "Orange"
+                    },
+                    {
+                      "value": "violet",
+                      "label": "Violet"
+                    },
+                    {
+                      "value": "green",
+                      "label": "Green"
+                    },
+                    {
+                      "value": "pink",
+                      "label": "Pink"
+                    },
+                    {
+                      "value": "blue",
+                      "label": "Blue"
+                    },
+                    {
+                      "value": "yellow",
+                      "label": "Yellow"
+                    },
+                    {
+                      "value": "red",
+                      "label": "Red"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "host": {
+          "methods": [
+            {
+              "id": "describe",
+              "title": "Describe",
+              "description": "Says that Live Wall is installed. Takes no input. Answers { installed: true, title: string }."
+            },
+            {
+              "id": "follow-wall",
+              "title": "Follow the wall",
+              "description": "Publishes who shows the wall and how hard each worker is working, at once and then every two seconds. Takes { surfaceId: string }, the surface that shows it. Each message is { screens: string[], loads: { workerId: string, processor: number[], memory: number[], memoryBytes: number }[] }: the ids of the surfaces showing the wall, and for each worker its latest measurements, oldest first, as fractions from 0 to 1."
+            },
+            {
+              "id": "report-load",
+              "title": "Report a worker's load",
+              "description": "Called by Live Wall's own daemon on each worker with one measurement. Takes { workerId: string, processor: number, memory: number, memoryBytes: number }, the first two as fractions from 0 to 1. Answers { showing: boolean }, whether any screen shows the wall now."
+            }
+          ]
+        },
+        "worker": {
+          "daemon": {
+            "title": "Load meter",
+            "description": "Measures the processor and memory in use on its worker and hands them to the wall."
+          }
+        }
+      }
+    }
+  ]
+}
