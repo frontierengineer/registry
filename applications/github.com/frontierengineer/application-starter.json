@@ -1,0 +1,54 @@
+{
+  "id": "github.com/frontierengineer/application-starter",
+  "repository": "https://github.com/frontierengineer/application-starter",
+  "repositoryId": 1497352304,
+  "unpublished": false,
+  "releases": [
+    {
+      "hash": "406c2beadebd8ef8564e3e0068d2922ce629fcea",
+      "sourceSha256": "a0ff8d0ce3fd0100a0ebae4b6170b7fda00c7924ef5dfc7b13d0973c029449db",
+      "listedAt": "2026-12-15T06:19:07.000Z",
+      "flags": [],
+      "platformBuild": "fc97067a11431895ca178d04d4da8fc1d505dada",
+      "contributions": {
+        "id": "github.com/frontierengineer/application-starter",
+        "title": "Starter",
+        "color": "#3b82f6",
+        "description": "One panel, one action and one method: a whole Application, small enough to read in a minute and yours to change.",
+        "surface": {
+          "panels": [
+            {
+              "id": "main",
+              "title": "Starter",
+              "icon": [
+                {
+                  "d": "M4 4h16v16H4z",
+                  "kind": "outline"
+                }
+              ],
+              "minWidth": 240,
+              "minHeight": 160
+            }
+          ],
+          "actions": [
+            {
+              "id": "say-hello",
+              "title": "Say hello",
+              "description": "Keeps a new greeting in the store and brings its panel forward."
+            }
+          ]
+        },
+        "host": {
+          "methods": [
+            {
+              "id": "greeting",
+              "title": "Greeting",
+              "description": "Takes no input. Answers { text: string }, the greeting the store holds, or the first one."
+            }
+          ],
+          "setupCheck": {}
+        }
+      }
+    }
+  ]
+}
