@@ -49,6 +49,65 @@
           "setupCheck": {}
         }
       }
+    },
+    {
+      "hash": "b0fa5570db45034a21302ceb7194d8c5a08df02b",
+      "sourceSha256": "f353be395b15b535114178941e0b7cc315bc25bea8d07ced26fad288c825a64a",
+      "listedAt": "2026-12-15T07:00:24.000Z",
+      "flags": [],
+      "platformBuild": "fc97067a11431895ca178d04d4da8fc1d505dada",
+      "contributions": {
+        "id": "github.com/frontierengineer/application-starter",
+        "title": "Starter",
+        "color": "#3b82f6",
+        "description": "One panel, one action and one method: a whole Application, small enough to read in a minute and yours to change.",
+        "surface": {
+          "panels": [
+            {
+              "id": "main",
+              "title": "Starter",
+              "description": "Says hello",
+              "icon": [
+                {
+                  "d": "M4 4h16v16H4z",
+                  "kind": "outline"
+                }
+              ],
+              "minWidth": 240,
+              "minHeight": 160
+            }
+          ],
+          "deckPresets": [
+            {
+              "id": "starter",
+              "title": "Starter",
+              "description": "The panel alone, filling the deck.",
+              "layout": {
+                "stack": [
+                  "main"
+                ]
+              }
+            }
+          ],
+          "actions": [
+            {
+              "id": "say-hello",
+              "title": "Say hello",
+              "description": "Keeps a new greeting in the store. Every panel that shows it changes at once."
+            }
+          ]
+        },
+        "host": {
+          "methods": [
+            {
+              "id": "greeting",
+              "title": "Greeting",
+              "description": "Takes no input. Answers { text: string }, the greeting the store holds, or the first one."
+            }
+          ],
+          "setupCheck": {}
+        }
+      }
     }
   ]
 }
