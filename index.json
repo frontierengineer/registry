@@ -136,8 +136,8 @@
       "description": "Transcribes what is said into a surface's microphone on your own workers, with nothing sent anywhere else: Whisper base.en hears English by default, and Whisper small.en, Whisper distil-large-v3, Moonshine base and Parakeet TDT 0.6B v2 can be chosen instead. Choose it in the Speech tab of Settings; it downloads its model to the worker it runs on the first time, about 160 MB for Whisper base.en.",
       "color": "#0ea5e9",
       "latest": {
-        "hash": "c2c901c3bb70440db0a748e599e4aa26799dd348",
-        "listedAt": "2026-12-14T07:54:03.000Z",
+        "hash": "4321b9822604dfeb87001c0c9c8b74c1cc1212d0",
+        "listedAt": "2026-12-16T07:27:06.000Z",
         "flags": [
           "network",
           "processes",
