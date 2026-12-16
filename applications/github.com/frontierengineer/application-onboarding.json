@@ -132,6 +132,135 @@
           ]
         }
       }
+    },
+    {
+      "hash": "5bdf11307757ce7ce019be3a64894db8261875fd",
+      "sourceSha256": "dd73dfbc24bb05a8194006a72cd4fd9be394f0aa3d47d0e6739dfbf2bbdbc6f1",
+      "listedAt": "2026-12-16T07:26:44.000Z",
+      "flags": [],
+      "platformBuild": "39715baf1bc7747ca1ad69c34941ad11206d3aaa",
+      "contributions": {
+        "id": "github.com/frontierengineer/application-onboarding",
+        "title": "Onboarding",
+        "color": "#0ca678",
+        "description": "A guide who shows you around Frontier: talk or type with it, and work through a checklist of the things worth knowing, at your own pace.",
+        "sessions": {
+          "visibility": "private"
+        },
+        "surface": {
+          "panels": [
+            {
+              "id": "guide",
+              "title": "Guide",
+              "description": "Your onboarding agent. It greets you, answers what you ask by voice or in writing, opens pages for you and walks you through the checklist.",
+              "icon": [
+                {
+                  "d": "M5 5h14a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H9l-4 3.5V6a1 1 0 0 1 1-1z",
+                  "kind": "outline"
+                },
+                {
+                  "d": "M12 7.6l.9 2 2.1.9-2.1.9-.9 2-.9-2-2.1-.9 2.1-.9z",
+                  "kind": "solid"
+                }
+              ],
+              "minWidth": 300,
+              "minHeight": 320
+            },
+            {
+              "id": "checklist",
+              "title": "Checklist",
+              "description": "What there is to learn about Frontier. Press one and the guide takes you through it; each is checked off as you do it.",
+              "icon": [
+                {
+                  "d": "M4 6.5l1.6 1.6L8.5 5M4 12.5l1.6 1.6 2.9-3.1M4 18.5l1.6 1.6 2.9-3.1",
+                  "kind": "outline"
+                },
+                {
+                  "d": "M12 7h8M12 13h8M12 19h8",
+                  "kind": "outline"
+                }
+              ],
+              "minWidth": 240,
+              "minHeight": 280
+            }
+          ],
+          "deckPresets": [
+            {
+              "id": "welcome",
+              "title": "Welcome",
+              "description": "The guide beside its checklist: where a new installation starts.",
+              "layout": {
+                "split": "across",
+                "children": [
+                  {
+                    "stack": [
+                      "checklist"
+                    ]
+                  },
+                  {
+                    "stack": [
+                      "guide"
+                    ]
+                  }
+                ],
+                "shares": [
+                  1,
+                  1.9
+                ]
+              }
+            }
+          ]
+        },
+        "host": {
+          "methods": [
+            {
+              "id": "read-checklist",
+              "title": "Read the checklist",
+              "description": "The onboarding checklist. Input: nothing. Answers { items: [{ item, title, done }], current }: current is the item the person is on, or null."
+            },
+            {
+              "id": "complete-item",
+              "title": "Check off an item",
+              "description": "Checks an item of the onboarding checklist off once the person has done it. Input: item (string, an id read-checklist answers). Answers { item, done, next }: done is false where the person has unchecked it themselves, which stays so; next is the title of the next item not done, or null."
+            },
+            {
+              "id": "open-conversation",
+              "title": "Open the conversation",
+              "description": "For Onboarding's own panels: settles a reply that was cut off by a restart, and says whether one is being written. A person's alone."
+            },
+            {
+              "id": "send",
+              "title": "Send to the guide",
+              "description": "For Onboarding's own panels: what the person said, or the item they picked, for the guide to answer. A person's alone."
+            },
+            {
+              "id": "stop",
+              "title": "Stop the guide",
+              "description": "For Onboarding's own panels: stops the reply being written, keeping what was. A person's alone."
+            },
+            {
+              "id": "start-again",
+              "title": "Start again",
+              "description": "For Onboarding's own panels: clears the conversation, and the checklist too when asked. A person's alone."
+            },
+            {
+              "id": "set-item",
+              "title": "Check or uncheck an item",
+              "description": "For Onboarding's own panels: checks an item or unchecks it as the person says, or as Frontier shows it done. A person's alone."
+            },
+            {
+              "id": "find-repositories",
+              "title": "Find repositories",
+              "description": "For Onboarding's own panels: the git repositories under the home directory of each connected Worker, once the person presses for it. A person's alone."
+            },
+            {
+              "id": "make-demo",
+              "title": "Make a demo repository",
+              "description": "For Onboarding's own panels: a new git repository with one commit in a directory of its own, once the person presses for it. A person's alone."
+            }
+          ]
+        }
+      }
     }
   ]
 }
