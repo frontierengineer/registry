@@ -391,6 +391,59 @@
           ]
         }
       }
+    },
+    {
+      "hash": "ea3f6730edd158bbec3ae0282e327d3141743c22",
+      "sourceSha256": "98a56604de26900a79e0105d6d35fe452fd7ba3010cd73ac974dfe8c6f793725",
+      "listedAt": "2026-12-18T05:27:26.000Z",
+      "flags": [],
+      "platformBuild": "a04ead9cb5bd5e7fd2076f31b811fa14fafdab7b",
+      "contributions": {
+        "id": "github.com/frontierengineer/application-git-provisioner",
+        "title": "Changes",
+        "color": "#e8590c",
+        "description": "Shows what changed in each workspace of a project, to review file by file, commit or discard.",
+        "surface": {
+          "panels": [
+            {
+              "id": "changes",
+              "title": "Changes",
+              "description": "What changed in each workspace of a project, beside the list of projects and their workspaces, to review, commit or discard.",
+              "icon": [
+                {
+                  "d": "M6 4v12M6 16a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM18 8a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM18 8c0 5-6 4-11.5 8",
+                  "kind": "outline"
+                }
+              ],
+              "minWidth": 640,
+              "minHeight": 360,
+              "inputs": [
+                "pointer"
+              ]
+            },
+            {
+              "id": "changes-compact",
+              "title": "Changes, one at a time",
+              "description": "The projects and their workspaces, then what changed in the one you choose.",
+              "icon": [
+                {
+                  "d": "M6 4v12M6 16a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM18 8a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM18 8c0 5-6 4-11.5 8",
+                  "kind": "outline"
+                }
+              ],
+              "minWidth": 320,
+              "minHeight": 320
+            }
+          ],
+          "actions": [
+            {
+              "id": "review-changes",
+              "title": "Review changes",
+              "description": "Opens Changes in a target of the deck shown, or brings it forward where it is already open there. Changes shows what changed in each workspace of every project, to review, commit or discard."
+            }
+          ]
+        }
+      }
     }
   ]
 }

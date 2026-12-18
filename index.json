@@ -42,16 +42,13 @@
     },
     {
       "id": "github.com/frontierengineer/application-git-provisioner",
-      "title": "Git provisioner",
-      "description": "Gives each session in a git repository a worktree and a branch of its own, keeps its uncommitted work when it releases its worktree, and shows what changed in each worktree to review, commit or discard.",
+      "title": "Changes",
+      "description": "Shows what changed in each workspace of a project, to review file by file, commit or discard.",
       "color": "#e8590c",
       "latest": {
-        "hash": "86310c0c89c1a465c14f3578ecb3024d566ba8c9",
-        "listedAt": "2026-12-14T07:53:56.000Z",
-        "flags": [
-          "processes",
-          "filesystem"
-        ]
+        "hash": "ea3f6730edd158bbec3ae0282e327d3141743c22",
+        "listedAt": "2026-12-18T05:27:26.000Z",
+        "flags": []
       }
     },
     {
