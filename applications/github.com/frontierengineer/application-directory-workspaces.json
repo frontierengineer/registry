@@ -2,7 +2,7 @@
   "id": "github.com/frontierengineer/application-directory-workspaces",
   "repository": "https://github.com/frontierengineer/application-directory-workspaces",
   "repositoryId": 1463737244,
-  "unpublished": false,
+  "unpublished": true,
   "releases": [
     {
       "hash": "caae4ca598fdded4acf4dc6b3b209857e9534426",

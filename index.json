@@ -27,20 +27,6 @@
       }
     },
     {
-      "id": "github.com/frontierengineer/application-directory-workspaces",
-      "title": "Directories",
-      "description": "Lets sessions work in any directory on a worker, one session at a time or every session at once.",
-      "color": "#2f9e44",
-      "latest": {
-        "hash": "6f2cc566dae89977866611b36535f7973ecd317d",
-        "listedAt": "2026-12-14T07:53:58.000Z",
-        "flags": [
-          "processes",
-          "filesystem"
-        ]
-      }
-    },
-    {
       "id": "github.com/frontierengineer/application-git-provisioner",
       "title": "Changes",
       "description": "Shows what changed in each workspace of a project, to review file by file, commit or discard.",
