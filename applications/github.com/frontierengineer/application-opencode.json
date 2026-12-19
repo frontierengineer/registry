@@ -262,6 +262,52 @@
           }
         }
       }
+    },
+    {
+      "hash": "dda06a59331d59c532fe5acc6e8fc61063638441",
+      "sourceSha256": "a38e916005bac03246cee62f0582690902c8baf66a3df7b2dc0a417fca455d0b",
+      "listedAt": "2026-12-19T14:35:22.000Z",
+      "flags": [
+        "processes",
+        "filesystem"
+      ],
+      "platformBuild": "83230a769756c1e575f333a486ccbf1b1b0e7869",
+      "contributions": {
+        "id": "github.com/frontierengineer/application-opencode",
+        "title": "OpenCode",
+        "color": "#4c6ef5",
+        "description": "Runs OpenCode as an agent on your workers. OpenCode works with its free models at once, and with your own model providers once you sign in to them on a worker.",
+        "surface": {
+          "configuration": {}
+        },
+        "worker": {
+          "runtime": {
+            "title": "OpenCode",
+            "options": [
+              {
+                "type": "text",
+                "key": "frontierTools",
+                "label": "Frontier tools",
+                "description": "The only Frontier tools the agent is given, by name, separated by commas, such as open_page, call_method. Left empty, it is given all of them, or none when it is confined."
+              },
+              {
+                "type": "boolean",
+                "key": "confined",
+                "label": "Confined to its directory",
+                "description": "The agent gets no shell, no edits, no web and no Skills, reads only files in the directory it runs in, and has only the Frontier tools named.",
+                "default": false
+              },
+              {
+                "type": "boolean",
+                "key": "withoutPersonalSetup",
+                "label": "Leave out your own setup",
+                "description": "The agent is not given your own OpenCode instructions, skills or configuration, and its home folder is an empty one. Frontier's Skills are still given to it, unless it is confined.",
+                "default": false
+              }
+            ]
+          }
+        }
+      }
     }
   ]
 }
