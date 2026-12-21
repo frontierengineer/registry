@@ -4800,6 +4800,374 @@
           ]
         }
       }
+    },
+    {
+      "hash": "fda21241376f19a8f3c0e2ddf63d75dc92c8877b",
+      "sourceSha256": "c376beb612e5804cf29e2167ed3a57a86ce28d582cf1c1a47bf24c25e647c57a",
+      "listedAt": "2026-12-21T23:42:55.000Z",
+      "flags": [],
+      "platformBuild": "7fac55cbcf1a2ec09df859377239e8ab93ca6a22",
+      "contributions": {
+        "id": "github.com/frontierengineer/application-chat",
+        "title": "Chat",
+        "color": "#6c5ce7",
+        "description": "Talk with agents. Start a chat on any runtime and worker, in a project or in a folder of its own, and follow every turn as it runs.",
+        "sessions": {
+          "visibility": "public"
+        },
+        "surface": {
+          "panels": [
+            {
+              "id": "chats",
+              "title": "Chats",
+              "description": "Your chats with agents and the other public sessions: find one and open it in a target of the deck, or start a new one.",
+              "icon": [
+                {
+                  "d": "M4 6h16M4 12h16M4 18h10",
+                  "kind": "outline"
+                }
+              ],
+              "minWidth": 240,
+              "minHeight": 320,
+              "opens": [
+                "chat",
+                "chat-compact"
+              ]
+            },
+            {
+              "id": "chat",
+              "title": "Chat",
+              "description": "One chat with an agent: its conversation, as it runs, and the composer. Opens on the chat chosen in Chats, its tab named by the chat.",
+              "icon": [
+                {
+                  "d": "M5 5h14a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H9l-4 3.5V6a1 1 0 0 1 1-1z",
+                  "kind": "outline"
+                }
+              ],
+              "minWidth": 320,
+              "minHeight": 360,
+              "inputs": [
+                "keyboard"
+              ],
+              "fields": [
+                {
+                  "type": "select",
+                  "key": "chat",
+                  "label": "Chat",
+                  "description": "The chat this panel shows. Empty shows the last one you chose in a panel placed like this one.",
+                  "choices": {
+                    "applicationId": "github.com/frontierengineer/application-chat",
+                    "optionSourceId": "chats"
+                  },
+                  "noneLabel": "The last one chosen",
+                  "emptyHint": "There are no chats yet."
+                },
+                {
+                  "type": "select",
+                  "key": "sessionId",
+                  "label": "Session",
+                  "description": "The session this panel opens on, where no chat is chosen above; a session a chat runs shows as that chat. A panel showing a chat keeps its session here, so the Sessions view finds it.",
+                  "choices": {
+                    "applicationId": "github.com/frontierengineer/application-chat",
+                    "optionSourceId": "sessions"
+                  },
+                  "noneLabel": "None",
+                  "emptyHint": "There are no sessions yet."
+                }
+              ]
+            },
+            {
+              "id": "chat-compact",
+              "title": "Compact chat",
+              "description": "Your chats with agents, the list or one chat at a time, sized for a hand.",
+              "icon": [
+                {
+                  "d": "M8 3h8a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z",
+                  "kind": "outline"
+                },
+                {
+                  "d": "M11 18h2",
+                  "kind": "outline"
+                }
+              ],
+              "minWidth": 320,
+              "minHeight": 400,
+              "fields": [
+                {
+                  "type": "select",
+                  "key": "chat",
+                  "label": "Chat",
+                  "description": "The chat this panel shows. Empty shows the last one you chose in a panel placed like this one.",
+                  "choices": {
+                    "applicationId": "github.com/frontierengineer/application-chat",
+                    "optionSourceId": "chats"
+                  },
+                  "noneLabel": "The last one chosen",
+                  "emptyHint": "There are no chats yet."
+                },
+                {
+                  "type": "select",
+                  "key": "sessionId",
+                  "label": "Session",
+                  "description": "The session this panel opens on, where no chat is chosen above; a session a chat runs shows as that chat. A panel showing a chat keeps its session here, so the Sessions view finds it.",
+                  "choices": {
+                    "applicationId": "github.com/frontierengineer/application-chat",
+                    "optionSourceId": "sessions"
+                  },
+                  "noneLabel": "None",
+                  "emptyHint": "There are no sessions yet."
+                }
+              ]
+            },
+            {
+              "id": "file",
+              "title": "File",
+              "description": "A file an agent named in a chat, read-only, at the line it named, as it is in the directory the chat's session works in. Opens when a file in a chat's conversation is pressed, its tab named by the file's path.",
+              "icon": [
+                {
+                  "d": "M6 3h8l4 4v14H6z",
+                  "kind": "outline"
+                },
+                {
+                  "d": "M14 3v4h4",
+                  "kind": "outline"
+                },
+                {
+                  "d": "M9 13h6M9 17h6",
+                  "kind": "outline"
+                }
+              ],
+              "minWidth": 240,
+              "minHeight": 160,
+              "fields": [
+                {
+                  "type": "select",
+                  "key": "sessionId",
+                  "label": "Session",
+                  "description": "The session whose directory holds the file. A session a chat runs shows as that chat.",
+                  "choices": {
+                    "applicationId": "github.com/frontierengineer/application-chat",
+                    "optionSourceId": "sessions"
+                  },
+                  "noneLabel": "None",
+                  "emptyHint": "There are no sessions yet."
+                },
+                {
+                  "type": "text",
+                  "key": "path",
+                  "label": "File",
+                  "description": "The file's path in the session's directory, or its absolute path on the session's worker."
+                },
+                {
+                  "type": "number",
+                  "key": "line",
+                  "label": "Line",
+                  "description": "The line shown first, from 1; empty shows the file from its top."
+                }
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "id": "new-chat",
+              "title": "New chat",
+              "description": "Opens a new chat in a target of the deck shown, where a person writes the first prompt and chooses the runtime, worker, model, permissions and project."
+            },
+            {
+              "id": "start-chat",
+              "title": "Start a chat",
+              "description": "Starts a chat with an agent on the given runtime and worker, sends it the prompt, and opens it in a target of the deck shown, where there is one.",
+              "input": [
+                {
+                  "type": "select",
+                  "key": "runtime",
+                  "label": "Runtime",
+                  "required": true,
+                  "choices": {
+                    "entity": "runtime"
+                  }
+                },
+                {
+                  "type": "select",
+                  "key": "worker",
+                  "label": "Worker",
+                  "required": true,
+                  "choices": {
+                    "entity": "worker"
+                  }
+                },
+                {
+                  "type": "text",
+                  "key": "prompt",
+                  "label": "Prompt",
+                  "required": true
+                },
+                {
+                  "type": "text",
+                  "key": "title",
+                  "label": "Title",
+                  "description": "Named from the prompt when left empty."
+                }
+              ]
+            },
+            {
+              "id": "open-chat",
+              "title": "Open chat",
+              "description": "Opens a chat in a target of the deck shown, or brings its tab forward where it is already open there.",
+              "input": [
+                {
+                  "type": "select",
+                  "key": "chat",
+                  "label": "Chat",
+                  "required": true,
+                  "choices": {
+                    "applicationId": "github.com/frontierengineer/application-chat",
+                    "optionSourceId": "chats"
+                  },
+                  "emptyHint": "There are no chats yet."
+                }
+              ]
+            },
+            {
+              "id": "prompt-chat",
+              "title": "Send to a chat",
+              "description": "Sends a prompt to a chat's agent, resuming the chat first if it was released. The prompt waits its turn while the agent is busy.",
+              "input": [
+                {
+                  "type": "select",
+                  "key": "chat",
+                  "label": "Chat",
+                  "required": true,
+                  "choices": {
+                    "applicationId": "github.com/frontierengineer/application-chat",
+                    "optionSourceId": "chats"
+                  },
+                  "emptyHint": "There are no chats yet."
+                },
+                {
+                  "type": "text",
+                  "key": "prompt",
+                  "label": "Prompt",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "id": "release-chat",
+              "title": "Release chat",
+              "description": "Stops a chat's agent. The conversation and the files where it worked are kept, and the next prompt resumes it.",
+              "input": [
+                {
+                  "type": "select",
+                  "key": "chat",
+                  "label": "Chat",
+                  "required": true,
+                  "choices": {
+                    "applicationId": "github.com/frontierengineer/application-chat",
+                    "optionSourceId": "chats"
+                  },
+                  "emptyHint": "There are no chats yet."
+                }
+              ]
+            },
+            {
+              "id": "open-approval",
+              "title": "Open the chat waiting for approval",
+              "description": "Opens the chat whose agent has waited longest for your approval, in a target of the deck shown, where its request is answered. Says so when no chat waits."
+            }
+          ],
+          "badges": [
+            {
+              "id": "approvals",
+              "title": "Approvals",
+              "icon": [
+                {
+                  "d": "M5 5h14a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H9l-4 3.5V6a1 1 0 0 1 1-1z",
+                  "kind": "outline"
+                }
+              ],
+              "description": "Chats whose agent waits for your approval.",
+              "actionId": "open-approval"
+            }
+          ],
+          "deckPresets": [
+            {
+              "id": "chats-and-chat",
+              "title": "Chats + Conversation",
+              "icon": "chat",
+              "description": "Your chats beside the ones you have open: pick one in Chats and it opens as a tab of the Chat target, or comes forward where it is already open.",
+              "layout": {
+                "split": "across",
+                "children": [
+                  {
+                    "stack": [
+                      "chats"
+                    ]
+                  },
+                  {
+                    "target": "Chat",
+                    "mode": "multi"
+                  }
+                ],
+                "shares": [
+                  1,
+                  2.4
+                ]
+              }
+            }
+          ],
+          "optionSources": [
+            {
+              "id": "chats",
+              "title": "Chats"
+            },
+            {
+              "id": "sessions",
+              "title": "Sessions"
+            }
+          ],
+          "keybindings": [
+            {
+              "chord": "alt+n",
+              "actionId": "new-chat"
+            }
+          ]
+        },
+        "host": {
+          "methods": [
+            {
+              "id": "create-chat",
+              "title": "Create chat",
+              "description": "Starts a chat: a public session on a runtime and worker, in a project or in a folder of its own, recorded in Chat. Input: runtimeId and workerId (strings, required); title (string); chatId (string of 1 to 64 letters, digits, hyphens and underscores: the id the chat takes, refused when a chat has it; one is made when absent); model ({ modelId, settings }); agentDefinitionId (string); permissionMode ('ask', 'auto' or 'allow', one the runtime offers: how far the agent acts without asking; every later session of the chat starts in it; Frontier's default, allow, when absent); projectId (string), a project on that worker, for the chat to work in a new worktree of it, on a branch named from workName (string; Frontier makes it fit for a branch, at most 30 characters, and names one such as carve-lantern when it is absent); or workspaceId (string), a workspace of a project on that worker to share, the project's own checkout or another session's worktree, not both; with neither, the chat works in a folder of its own; every later session of the chat works in the same place; prompt (a string or prompt content parts) to send at once; wait (boolean, default true): false answers as soon as the chat is recorded, with sessionId null, and starts its agent in the background, the chat's record saying it is starting and, if it does not start, why. Answers { chatId, sessionId, turn: { turnId, queued } or null }."
+            },
+            {
+              "id": "prompt-chat",
+              "title": "Prompt chat",
+              "description": "Sends a prompt to a chat's agent. A released chat, or one whose session ended, is resumed first on a fresh session that continues the same conversation. A prompt sent while a turn runs is queued, the latest replacing any earlier queued one. Input: chatId (string), prompt (a string or prompt content parts), spoken (boolean, default false): true when the person said it in real time, so its agent is told that its reply is read aloud, with the rules for that on the first such turn of its conversation; wait (boolean, default true): false answers at once when the chat must start again, with sessionId and turnId null, and sends the prompt once its agent runs. Answers { sessionId, turnId, queued }."
+            },
+            {
+              "id": "resume-chat",
+              "title": "Resume chat",
+              "description": "Starts a released chat again on a fresh session that continues its conversation, in the workspace of its project, or the folder of its own, it worked in before, and in the permission mode its last session ran in. Does nothing to a chat that is running. Input: chatId (string), wait (boolean, default true): false answers at once, with sessionId null, and starts it in the background. Answers { sessionId }."
+            },
+            {
+              "id": "release-chat",
+              "title": "Release chat",
+              "description": "Stops a chat's agent and ends its session, keeping the conversation and the files where it worked so the chat can resume. Input: chatId (string). Answers { released }, false when it was not running."
+            },
+            {
+              "id": "remove-chat",
+              "title": "Remove chat",
+              "description": "Releases a chat and removes it from Chat. Its session, with the worktree or folder it worked in, and the agent's own record of the conversation stay until that session is deleted. Input: chatId (string). Answers { removed: true }."
+            },
+            {
+              "id": "list-chats",
+              "title": "List chats",
+              "description": "Every chat in Chat, most recently prompted first, each with its id, title, runtimeId, workerId, project ({ projectId, title, workspaceId, branch, workName }, or null for a chat in a folder of its own), model, permissionMode (absent when the chat named none), sessionId (null when released), agentSessionId, createdAt, lastPromptAt and releasedAt. Input: none. Answers { chats }."
+            }
+          ]
+        }
+      }
     }
   ]
 }
