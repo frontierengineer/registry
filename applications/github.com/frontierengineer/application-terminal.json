@@ -435,6 +435,93 @@
           ]
         }
       }
+    },
+    {
+      "hash": "fc195af4826d43bf4efa0297a4d36c58d59ccf51",
+      "sourceSha256": "4997c081d3e270ed8102e700ef0b4bf9438093fd23dbceb5a0b282da74f3084d",
+      "listedAt": "2026-12-21T23:43:07.000Z",
+      "flags": [],
+      "platformBuild": "7fac55cbcf1a2ec09df859377239e8ab93ca6a22",
+      "contributions": {
+        "id": "github.com/frontierengineer/application-terminal",
+        "title": "Terminals",
+        "color": "#2f9e6e",
+        "description": "Terminals on every worker, side by side. Start one on any worker and it opens as a tab of the deck's target, where the tabs split and tile.",
+        "surface": {
+          "panels": [
+            {
+              "id": "terminals",
+              "title": "Terminals",
+              "description": "Every worker with every terminal open on it, whoever opened it, and its projects with their checkout and worktrees: start one in the worker's home or in a workspace of a project, bring its tab forward, open it again after its tab was closed, or end it.",
+              "icon": [
+                {
+                  "d": "M3 5h18v14H3z",
+                  "kind": "outline"
+                },
+                {
+                  "d": "M7 10l2.5 2L7 14",
+                  "kind": "outline"
+                },
+                {
+                  "d": "M13 9h4M13 12h4M13 15h4",
+                  "kind": "outline"
+                }
+              ],
+              "minWidth": 220,
+              "minHeight": 240,
+              "opens": [
+                "frontier:terminal"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "id": "new-terminal",
+              "title": "New terminal",
+              "description": "Starts a terminal on the given worker, or on the first connected one, and opens it as a tab in a target of the deck shown. The terminal runs the person's shell in the worker's home.",
+              "input": [
+                {
+                  "type": "select",
+                  "key": "worker",
+                  "label": "Worker",
+                  "description": "The first connected worker when left empty.",
+                  "choices": {
+                    "entity": "worker"
+                  },
+                  "noneLabel": "The first connected worker",
+                  "emptyHint": "There are no workers yet."
+                }
+              ]
+            }
+          ],
+          "deckPresets": [
+            {
+              "id": "terminals",
+              "title": "Terminals",
+              "icon": "terminal",
+              "description": "The workers and their terminals beside the ones you have open: each terminal is a tab of the Terminals target, to drag, split and tile.",
+              "layout": {
+                "split": "across",
+                "children": [
+                  {
+                    "stack": [
+                      "terminals"
+                    ]
+                  },
+                  {
+                    "target": "Terminals",
+                    "mode": "multi"
+                  }
+                ],
+                "shares": [
+                  1,
+                  3.4
+                ]
+              }
+            }
+          ]
+        }
+      }
     }
   ]
 }
