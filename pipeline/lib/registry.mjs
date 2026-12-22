@@ -12,6 +12,8 @@
 //   blocklist.json             { applications: [{ id, reason }], releases: [{ id, hash, reason }], publishers: [{ publisher, reason }] }
 //   checks/<commit hash>.json  { repository, commitHash, outcome: listed|rejected|pending, reason, checkedAt }
 //   platform.json              { builds: [{ buildId, publishedAt }] }
+//   popular/mcp-servers.json   { builtAt, servers: [{ icon, server }] }          the most popular first (lib/popular.mjs)
+//   popular/skills.json        { builtAt, skills: [{ repository, name, installs }] }
 //
 //   Release = { hash, sourceSha256, listedAt, flags: string[], platformBuild, contributions }
 //             sourceSha256 is the source digest of the files of the gzipped tar GitHub serves for
