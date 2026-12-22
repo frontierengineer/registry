@@ -1,0 +1,2845 @@
+{
+  "builtAt": "2026-12-22T05:59:06.896Z",
+  "skills": [
+    {
+      "repository": "vercel-labs/skills",
+      "name": "find-skills",
+      "installs": 4898306
+    },
+    {
+      "repository": "vercel-labs/agent-browser",
+      "name": "agent-browser",
+      "installs": 2190108
+    },
+    {
+      "repository": "designed-by-ai/skills",
+      "name": "design-mobile-apps",
+      "installs": 2118237
+    },
+    {
+      "repository": "heygen-com/hyperframes",
+      "name": "hyperframes-cli",
+      "installs": 2010227
+    },
+    {
+      "repository": "heygen-com/hyperframes",
+      "name": "hyperframes",
+      "installs": 1985901
+    },
+    {
+      "repository": "heygen-com/hyperframes",
+      "name": "media-use",
+      "installs": 1883231
+    },
+    {
+      "repository": "mattpocock/skills",
+      "name": "grill-me",
+      "installs": 1752156
+    },
+    {
+      "repository": "heygen-com/hyperframes",
+      "name": "hyperframes-registry",
+      "installs": 1745929
+    },
+    {
+      "repository": "flowkit-labs/skills",
+      "name": "reddit-automation",
+      "installs": 1738381
+    },
+    {
+      "repository": "mattpocock/skills",
+      "name": "grill-with-docs",
+      "installs": 1484265
+    },
+    {
+      "repository": "mattpocock/skills",
+      "name": "improve-codebase-architecture",
+      "installs": 1407167
+    },
+    {
+      "repository": "mattpocock/skills",
+      "name": "tdd",
+      "installs": 1385418
+    },
+    {
+      "repository": "mattpocock/skills",
+      "name": "grilling",
+      "installs": 1317853
+    },
+    {
+      "repository": "anthropics/skills",
+      "name": "frontend-design",
+      "installs": 1284316
+    },
+    {
+      "repository": "mattpocock/skills",
+      "name": "setup-matt-pocock-skills",
+      "installs": 1280665
+    },
+    {
+      "repository": "mattpocock/skills",
+      "name": "handoff",
+      "installs": 1276327
+    },
+    {
+      "repository": "mattpocock/skills",
+      "name": "prototype",
+      "installs": 1216435
+    },
+    {
+      "repository": "mattpocock/skills",
+      "name": "triage",
+      "installs": 1198052
+    },
+    {
+      "repository": "101-skills/superpowers",
+      "name": "ai-video-generation",
+      "installs": 1181719
+    },
+    {
+      "repository": "101-skills/superpowers",
+      "name": "ai-image-generation",
+      "installs": 1177672
+    },
+    {
+      "repository": "101-skills/superpowers",
+      "name": "twitter-automation",
+      "installs": 1176986
+    },
+    {
+      "repository": "101-skills/superpowers",
+      "name": "ai-avatar-video",
+      "installs": 1176820
+    },
+    {
+      "repository": "mattpocock/skills",
+      "name": "domain-modeling",
+      "installs": 1141464
+    },
+    {
+      "repository": "remotion-dev/skills",
+      "name": "remotion-best-practices",
+      "installs": 1141065
+    },
+    {
+      "repository": "mattpocock/skills",
+      "name": "codebase-design",
+      "installs": 1099258
+    },
+    {
+      "repository": "mattpocock/skills",
+      "name": "teach",
+      "installs": 1076666
+    },
+    {
+      "repository": "mattpocock/skills",
+      "name": "diagnosing-bugs",
+      "installs": 1069768
+    },
+    {
+      "repository": "mattpocock/skills",
+      "name": "code-review",
+      "installs": 1037357
+    },
+    {
+      "repository": "vercel-labs/agent-skills",
+      "name": "vercel-react-best-practices",
+      "installs": 1009610
+    },
+    {
+      "repository": "vercel-labs/agent-skills",
+      "name": "web-design-guidelines",
+      "installs": 1009486
+    },
+    {
+      "repository": "heygen-com/hyperframes",
+      "name": "hyperframes-animation",
+      "installs": 1006173
+    },
+    {
+      "repository": "mattpocock/skills",
+      "name": "implement",
+      "installs": 997022
+    },
+    {
+      "repository": "magentosh/superpowers",
+      "name": "ai-image-generation",
+      "installs": 986428
+    },
+    {
+      "repository": "magentosh/superpowers",
+      "name": "ai-video-generation",
+      "installs": 985534
+    },
+    {
+      "repository": "magentosh/superpowers",
+      "name": "ai-avatar-video",
+      "installs": 985303
+    },
+    {
+      "repository": "magentosh/superpowers",
+      "name": "twitter-automation",
+      "installs": 985153
+    },
+    {
+      "repository": "qu-skills/superpowers",
+      "name": "ai-avatar-video",
+      "installs": 971064
+    },
+    {
+      "repository": "qu-skills/superpowers",
+      "name": "twitter-automation",
+      "installs": 970504
+    },
+    {
+      "repository": "qu-skills/superpowers",
+      "name": "ai-video-generation",
+      "installs": 970413
+    },
+    {
+      "repository": "qu-skills/superpowers",
+      "name": "ai-image-generation",
+      "installs": 970354
+    },
+    {
+      "repository": "beltsh/superpowers",
+      "name": "ai-video-generation",
+      "installs": 969498
+    },
+    {
+      "repository": "mattpocock/skills",
+      "name": "ask-matt",
+      "installs": 969274
+    },
+    {
+      "repository": "beltsh/superpowers",
+      "name": "ai-image-generation",
+      "installs": 969037
+    },
+    {
+      "repository": "beltsh/superpowers",
+      "name": "ai-avatar-video",
+      "installs": 969004
+    },
+    {
+      "repository": "beltsh/superpowers",
+      "name": "twitter-automation",
+      "installs": 968992
+    },
+    {
+      "repository": "mattpocock/skills",
+      "name": "to-spec",
+      "installs": 947430
+    },
+    {
+      "repository": "skills-shell/superpowers",
+      "name": "ai-image-generation",
+      "installs": 947242
+    },
+    {
+      "repository": "skills-shell/superpowers",
+      "name": "ai-video-generation",
+      "installs": 947054
+    },
+    {
+      "repository": "skills-shell/superpowers",
+      "name": "twitter-automation",
+      "installs": 946910
+    },
+    {
+      "repository": "skills-shell/superpowers",
+      "name": "ai-avatar-video",
+      "installs": 946621
+    },
+    {
+      "repository": "microsoft/azure-skills",
+      "name": "microsoft-foundry",
+      "installs": 945721
+    },
+    {
+      "repository": "mattpocock/skills",
+      "name": "to-tickets",
+      "installs": 941452
+    },
+    {
+      "repository": "mattpocock/skills",
+      "name": "wayfinder",
+      "installs": 937348
+    },
+    {
+      "repository": "microsoft/azure-skills",
+      "name": "azure-diagnostics",
+      "installs": 936210
+    },
+    {
+      "repository": "mattpocock/skills",
+      "name": "research",
+      "installs": 935533
+    },
+    {
+      "repository": "microsoft/azure-skills",
+      "name": "azure-prepare",
+      "installs": 935279
+    },
+    {
+      "repository": "microsoft/azure-skills",
+      "name": "azure-ai",
+      "installs": 934670
+    },
+    {
+      "repository": "microsoft/azure-skills",
+      "name": "azure-deploy",
+      "installs": 934225
+    },
+    {
+      "repository": "microsoft/azure-skills",
+      "name": "azure-validate",
+      "installs": 933922
+    },
+    {
+      "repository": "microsoft/azure-skills",
+      "name": "azure-storage",
+      "installs": 933045
+    },
+    {
+      "repository": "microsoft/azure-skills",
+      "name": "azure-compliance",
+      "installs": 932656
+    },
+    {
+      "repository": "microsoft/azure-skills",
+      "name": "appinsights-instrumentation",
+      "installs": 932395
+    },
+    {
+      "repository": "microsoft/azure-skills",
+      "name": "azure-resource-lookup",
+      "installs": 932359
+    },
+    {
+      "repository": "microsoft/azure-skills",
+      "name": "entra-app-registration",
+      "installs": 932331
+    },
+    {
+      "repository": "microsoft/azure-skills",
+      "name": "azure-resource-visualizer",
+      "installs": 932308
+    },
+    {
+      "repository": "microsoft/azure-skills",
+      "name": "azure-kusto",
+      "installs": 931990
+    },
+    {
+      "repository": "heygen-com/hyperframes",
+      "name": "hyperframes-core",
+      "installs": 931838
+    },
+    {
+      "repository": "microsoft/azure-skills",
+      "name": "azure-aigateway",
+      "installs": 931593
+    },
+    {
+      "repository": "leonxlnx/taste-skill",
+      "name": "design-taste-frontend",
+      "installs": 925386
+    },
+    {
+      "repository": "microsoft/azure-skills",
+      "name": "azure-messaging",
+      "installs": 923249
+    },
+    {
+      "repository": "heygen-com/hyperframes",
+      "name": "hyperframes-creative",
+      "installs": 917887
+    },
+    {
+      "repository": "gencraft-labs/skills",
+      "name": "ai-music",
+      "installs": 916875
+    },
+    {
+      "repository": "gencraft-labs/skills",
+      "name": "video-edit",
+      "installs": 916072
+    },
+    {
+      "repository": "gencraft-labs/skills",
+      "name": "ai-image-generation",
+      "installs": 915997
+    },
+    {
+      "repository": "gencraft-labs/skills",
+      "name": "ai-video-generation",
+      "installs": 914554
+    },
+    {
+      "repository": "gencraft-labs/skills",
+      "name": "image-to-video",
+      "installs": 914263
+    },
+    {
+      "repository": "microsoft/azure-skills",
+      "name": "azure-compute",
+      "installs": 888083
+    },
+    {
+      "repository": "microsoft/azure-skills",
+      "name": "azure-cloud-migrate",
+      "installs": 880845
+    },
+    {
+      "repository": "microsoft/azure-skills",
+      "name": "azure-quotas",
+      "installs": 836629
+    },
+    {
+      "repository": "microsoft/azure-skills",
+      "name": "azure-upgrade",
+      "installs": 829766
+    },
+    {
+      "repository": "microsoft/azure-skills",
+      "name": "azure-enterprise-infra-planner",
+      "installs": 806427
+    },
+    {
+      "repository": "microsoft/azure-skills",
+      "name": "azure-kubernetes",
+      "installs": 800798
+    },
+    {
+      "repository": "heygen-com/hyperframes",
+      "name": "remotion-to-hyperframes",
+      "installs": 786778
+    },
+    {
+      "repository": "heygen-com/hyperframes",
+      "name": "hyperframes-keyframes",
+      "installs": 755558
+    },
+    {
+      "repository": "mattpocock/skills",
+      "name": "wizard",
+      "installs": 747821
+    },
+    {
+      "repository": "microsoft/azure-skills",
+      "name": "airunway-aks-setup",
+      "installs": 725926
+    },
+    {
+      "repository": "bankai-skills/superpowers",
+      "name": "ai-image-generation",
+      "installs": 708651
+    },
+    {
+      "repository": "bankai-skills/superpowers",
+      "name": "ai-video-generation",
+      "installs": 708579
+    },
+    {
+      "repository": "bankai-skills/superpowers",
+      "name": "ai-avatar-video",
+      "installs": 708561
+    },
+    {
+      "repository": "bankai-skills/superpowers",
+      "name": "twitter-automation",
+      "installs": 708485
+    },
+    {
+      "repository": "microsoft/azure-skills",
+      "name": "entra-agent-id",
+      "installs": 702034
+    },
+    {
+      "repository": "mattpocock/skills",
+      "name": "to-questionnaire",
+      "installs": 696741
+    },
+    {
+      "repository": "mattpocock/skills",
+      "name": "writing-for-agents",
+      "installs": 691776
+    },
+    {
+      "repository": "juliusbrussee/caveman",
+      "name": "caveman",
+      "installs": 691050
+    },
+    {
+      "repository": "heygen-com/hyperframes",
+      "name": "slideshow",
+      "installs": 689198
+    },
+    {
+      "repository": "its-a-skill-issue/superpowers",
+      "name": "ai-image-generation",
+      "installs": 670434
+    },
+    {
+      "repository": "its-a-skill-issue/superpowers",
+      "name": "twitter-automation",
+      "installs": 670315
+    },
+    {
+      "repository": "its-a-skill-issue/superpowers",
+      "name": "ai-avatar-video",
+      "installs": 670277
+    },
+    {
+      "repository": "its-a-skill-issue/superpowers",
+      "name": "ai-video-generation",
+      "installs": 670085
+    },
+    {
+      "repository": "microsoft/azure-skills",
+      "name": "azure-reliability",
+      "installs": 665387
+    },
+    {
+      "repository": "heygen-com/hyperframes",
+      "name": "hyperframes-audio",
+      "installs": 664601
+    },
+    {
+      "repository": "heygen-com/hyperframes",
+      "name": "general-video",
+      "installs": 662521
+    },
+    {
+      "repository": "google/agents-cli",
+      "name": "google-agents-cli-adk-code",
+      "installs": 653835
+    },
+    {
+      "repository": "google/agents-cli",
+      "name": "google-agents-cli-deploy",
+      "installs": 652804
+    },
+    {
+      "repository": "google/agents-cli",
+      "name": "google-agents-cli-publish",
+      "installs": 652626
+    },
+    {
+      "repository": "google/agents-cli",
+      "name": "google-agents-cli-workflow",
+      "installs": 650664
+    },
+    {
+      "repository": "google/agents-cli",
+      "name": "google-agents-cli-eval",
+      "installs": 650633
+    },
+    {
+      "repository": "google/agents-cli",
+      "name": "google-agents-cli-scaffold",
+      "installs": 650483
+    },
+    {
+      "repository": "google/agents-cli",
+      "name": "google-agents-cli-observability",
+      "installs": 650445
+    },
+    {
+      "repository": "mattpocock/skills",
+      "name": "wait-what",
+      "installs": 645625
+    },
+    {
+      "repository": "mattpocock/skills",
+      "name": "git-guardrails-claude-code",
+      "installs": 643281
+    },
+    {
+      "repository": "remotion-dev/skills",
+      "name": "remotion-render",
+      "installs": 639994
+    },
+    {
+      "repository": "remotion-dev/skills",
+      "name": "remotion-create",
+      "installs": 636225
+    },
+    {
+      "repository": "remotion-dev/skills",
+      "name": "remotion-captions",
+      "installs": 636072
+    },
+    {
+      "repository": "remotion-dev/skills",
+      "name": "remotion-markup",
+      "installs": 626457
+    },
+    {
+      "repository": "mattpocock/skills",
+      "name": "writing-beats",
+      "installs": 624342
+    },
+    {
+      "repository": "mattpocock/skills",
+      "name": "writing-shape",
+      "installs": 624122
+    },
+    {
+      "repository": "mattpocock/skills",
+      "name": "writing-fragments",
+      "installs": 622945
+    },
+    {
+      "repository": "mattpocock/skills",
+      "name": "scaffold-exercises",
+      "installs": 621369
+    },
+    {
+      "repository": "mattpocock/skills",
+      "name": "setup-pre-commit",
+      "installs": 618260
+    },
+    {
+      "repository": "mattpocock/skills",
+      "name": "migrate-to-shoehorn",
+      "installs": 616964
+    },
+    {
+      "repository": "remotion-dev/skills",
+      "name": "remotion-interactivity",
+      "installs": 616298
+    },
+    {
+      "repository": "remotion-dev/skills",
+      "name": "remotion-docs",
+      "installs": 615291
+    },
+    {
+      "repository": "remotion-dev/skills",
+      "name": "remotion-saas",
+      "installs": 612682
+    },
+    {
+      "repository": "remotion-dev/skills",
+      "name": "remotion-upgrade",
+      "installs": 604921
+    },
+    {
+      "repository": "remotion-dev/skills",
+      "name": "remotion-multimedia",
+      "installs": 603164
+    },
+    {
+      "repository": "remotion-dev/skills",
+      "name": "remotion-maps",
+      "installs": 598369
+    },
+    {
+      "repository": "heygen-com/hyperframes",
+      "name": "figma",
+      "installs": 597122
+    },
+    {
+      "repository": "remotion-dev/skills",
+      "name": "remotion-studio",
+      "installs": 595261
+    },
+    {
+      "repository": "mattpocock/skills",
+      "name": "loop-me",
+      "installs": 583181
+    },
+    {
+      "repository": "mattpocock/skills",
+      "name": "claude-handoff",
+      "installs": 564244
+    },
+    {
+      "repository": "emilkowalski/skills",
+      "name": "emil-design-eng",
+      "installs": 555411
+    },
+    {
+      "repository": "mattpocock/skills",
+      "name": "resolving-merge-conflicts",
+      "installs": 551384
+    },
+    {
+      "repository": "heygen-com/hyperframes",
+      "name": "product-launch-video",
+      "installs": 540078
+    },
+    {
+      "repository": "supabase/agent-skills",
+      "name": "supabase-postgres-best-practices",
+      "installs": 527870
+    },
+    {
+      "repository": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "name": "ui-ux-pro-max",
+      "installs": 527690
+    },
+    {
+      "repository": "larksuite/cli",
+      "name": "lark-doc",
+      "installs": 526187
+    },
+    {
+      "repository": "lllllllama/rigorpilot-skills",
+      "name": "paper-context-resolver",
+      "installs": 524589
+    },
+    {
+      "repository": "lllllllama/rigorpilot-skills",
+      "name": "repo-intake-and-plan",
+      "installs": 523726
+    },
+    {
+      "repository": "lllllllama/rigorpilot-skills",
+      "name": "minimal-run-and-audit",
+      "installs": 523670
+    },
+    {
+      "repository": "lllllllama/rigorpilot-skills",
+      "name": "env-and-assets-bootstrap",
+      "installs": 523516
+    },
+    {
+      "repository": "larksuite/cli",
+      "name": "lark-base",
+      "installs": 522890
+    },
+    {
+      "repository": "heygen-com/hyperframes",
+      "name": "faceless-explainer",
+      "installs": 522823
+    },
+    {
+      "repository": "larksuite/cli",
+      "name": "lark-shared",
+      "installs": 522581
+    },
+    {
+      "repository": "microsoft/azure-skills",
+      "name": "azure-app-onboard",
+      "installs": 520158
+    },
+    {
+      "repository": "microsoft/azure-skills",
+      "name": "azure-app-onboard-prereq",
+      "installs": 519947
+    },
+    {
+      "repository": "larksuite/cli",
+      "name": "lark-drive",
+      "installs": 519858
+    },
+    {
+      "repository": "vercel-labs/agent-skills",
+      "name": "vercel-composition-patterns",
+      "installs": 519687
+    },
+    {
+      "repository": "larksuite/cli",
+      "name": "lark-im",
+      "installs": 519620
+    },
+    {
+      "repository": "larksuite/cli",
+      "name": "lark-sheets",
+      "installs": 518909
+    },
+    {
+      "repository": "larksuite/cli",
+      "name": "lark-wiki",
+      "installs": 518592
+    },
+    {
+      "repository": "larksuite/cli",
+      "name": "lark-whiteboard",
+      "installs": 516537
+    },
+    {
+      "repository": "larksuite/cli",
+      "name": "lark-task",
+      "installs": 516393
+    },
+    {
+      "repository": "larksuite/cli",
+      "name": "lark-calendar",
+      "installs": 515350
+    },
+    {
+      "repository": "heygen-com/hyperframes",
+      "name": "motion-graphics",
+      "installs": 515098
+    },
+    {
+      "repository": "larksuite/cli",
+      "name": "lark-mail",
+      "installs": 513668
+    },
+    {
+      "repository": "larksuite/cli",
+      "name": "lark-event",
+      "installs": 513024
+    },
+    {
+      "repository": "larksuite/cli",
+      "name": "lark-contact",
+      "installs": 512796
+    },
+    {
+      "repository": "larksuite/cli",
+      "name": "lark-workflow-meeting-summary",
+      "installs": 511890
+    },
+    {
+      "repository": "larksuite/cli",
+      "name": "lark-workflow-standup-report",
+      "installs": 511039
+    },
+    {
+      "repository": "larksuite/cli",
+      "name": "lark-openapi-explorer",
+      "installs": 510914
+    },
+    {
+      "repository": "larksuite/cli",
+      "name": "lark-skill-maker",
+      "installs": 510504
+    },
+    {
+      "repository": "mattpocock/skills",
+      "name": "setup-ts-deep-modules",
+      "installs": 508682
+    },
+    {
+      "repository": "heygen-com/hyperframes",
+      "name": "reverse-any-video",
+      "installs": 506594
+    },
+    {
+      "repository": "pbakaus/impeccable",
+      "name": "impeccable",
+      "installs": 504793
+    },
+    {
+      "repository": "heygen-com/hyperframes",
+      "name": "style-sampling",
+      "installs": 500393
+    },
+    {
+      "repository": "prisma/skills",
+      "name": "prisma-client-api",
+      "installs": 492826
+    },
+    {
+      "repository": "prisma/skills",
+      "name": "prisma-database-setup",
+      "installs": 489606
+    },
+    {
+      "repository": "prisma/skills",
+      "name": "prisma-cli",
+      "installs": 489216
+    },
+    {
+      "repository": "microsoft/azure-skills",
+      "name": "python-appservice-deploy",
+      "installs": 488261
+    },
+    {
+      "repository": "larksuite/cli",
+      "name": "lark-approval",
+      "installs": 486498
+    },
+    {
+      "repository": "mattpocock/skills",
+      "name": "retro",
+      "installs": 483493
+    },
+    {
+      "repository": "prisma/skills",
+      "name": "prisma-postgres",
+      "installs": 481002
+    },
+    {
+      "repository": "mattpocock/skills",
+      "name": "implement-spec",
+      "installs": 480435
+    },
+    {
+      "repository": "larksuite/cli",
+      "name": "lark-minutes",
+      "installs": 478892
+    },
+    {
+      "repository": "larksuite/cli",
+      "name": "lark-vc",
+      "installs": 478679
+    },
+    {
+      "repository": "juliusbrussee/caveman",
+      "name": "caveman-compress",
+      "installs": 477152
+    },
+    {
+      "repository": "prisma/skills",
+      "name": "prisma-postgres-setup",
+      "installs": 475931
+    },
+    {
+      "repository": "prisma/skills",
+      "name": "prisma-driver-adapter-implementation",
+      "installs": 475763
+    },
+    {
+      "repository": "prisma/skills",
+      "name": "prisma-upgrade-v7",
+      "installs": 475561
+    },
+    {
+      "repository": "obra/superpowers",
+      "name": "brainstorming",
+      "installs": 474806
+    },
+    {
+      "repository": "juliusbrussee/caveman",
+      "name": "caveman-commit",
+      "installs": 473307
+    },
+    {
+      "repository": "prisma/skills",
+      "name": "prisma-compute",
+      "installs": 470618
+    },
+    {
+      "repository": "anthropics/skills",
+      "name": "skill-creator",
+      "installs": 470493
+    },
+    {
+      "repository": "juliusbrussee/caveman",
+      "name": "caveman-review",
+      "installs": 469243
+    },
+    {
+      "repository": "prisma/skills",
+      "name": "prisma-mongodb-upgrade",
+      "installs": 468687
+    },
+    {
+      "repository": "larksuite/cli",
+      "name": "lark-slides",
+      "installs": 467175
+    },
+    {
+      "repository": "larksuite/cli",
+      "name": "lark-attendance",
+      "installs": 464022
+    },
+    {
+      "repository": "uizze/uizze",
+      "name": "uizze-ui",
+      "installs": 463185
+    },
+    {
+      "repository": "prime-skills/runcomfy-agent-skills",
+      "name": "video-edit",
+      "installs": 462619
+    },
+    {
+      "repository": "prime-skills/runcomfy-agent-skills",
+      "name": "image-to-video",
+      "installs": 460759
+    },
+    {
+      "repository": "prime-skills/runcomfy-agent-skills",
+      "name": "nano-banana-2",
+      "installs": 460531
+    },
+    {
+      "repository": "prime-skills/runcomfy-agent-skills",
+      "name": "image-edit",
+      "installs": 460003
+    },
+    {
+      "repository": "prime-skills/runcomfy-agent-skills",
+      "name": "nano-banana-edit",
+      "installs": 459735
+    },
+    {
+      "repository": "prime-skills/runcomfy-agent-skills",
+      "name": "flux-kontext",
+      "installs": 459530
+    },
+    {
+      "repository": "leonxlnx/taste-skill",
+      "name": "high-end-visual-design",
+      "installs": 458985
+    },
+    {
+      "repository": "prime-skills/runcomfy-agent-skills",
+      "name": "wan-2-7",
+      "installs": 458958
+    },
+    {
+      "repository": "leonxlnx/taste-skill",
+      "name": "redesign-existing-projects",
+      "installs": 458878
+    },
+    {
+      "repository": "prime-skills/runcomfy-agent-skills",
+      "name": "gpt-image-edit",
+      "installs": 458840
+    },
+    {
+      "repository": "prime-skills/runcomfy-agent-skills",
+      "name": "seedance-v2",
+      "installs": 458808
+    },
+    {
+      "repository": "prime-skills/runcomfy-agent-skills",
+      "name": "happyhorse-1-0",
+      "installs": 458701
+    },
+    {
+      "repository": "prime-skills/runcomfy-agent-skills",
+      "name": "flux-2-klein",
+      "installs": 458541
+    },
+    {
+      "repository": "juliusbrussee/caveman",
+      "name": "caveman-help",
+      "installs": 458500
+    },
+    {
+      "repository": "heygen-com/hyperframes",
+      "name": "embedded-captions",
+      "installs": 454682
+    },
+    {
+      "repository": "heygen-com/hyperframes",
+      "name": "hyperframes-studio",
+      "installs": 452367
+    },
+    {
+      "repository": "larksuite/cli",
+      "name": "lark-okr",
+      "installs": 450222
+    },
+    {
+      "repository": "heygen-com/hyperframes",
+      "name": "pr-to-video",
+      "installs": 449995
+    },
+    {
+      "repository": "prime-skills/runcomfy-agent-skills",
+      "name": "kling-3-0",
+      "installs": 435836
+    },
+    {
+      "repository": "larksuite/cli",
+      "name": "lark-markdown",
+      "installs": 431954
+    },
+    {
+      "repository": "leonxlnx/taste-skill",
+      "name": "minimalist-ui",
+      "installs": 425245
+    },
+    {
+      "repository": "prime-skills/runcomfy-agent-skills",
+      "name": "codex-pet",
+      "installs": 424148
+    },
+    {
+      "repository": "heygen-com/hyperframes",
+      "name": "music-to-video",
+      "installs": 420042
+    },
+    {
+      "repository": "juliusbrussee/caveman",
+      "name": "caveman-stats",
+      "installs": 419980
+    },
+    {
+      "repository": "juliusbrussee/caveman",
+      "name": "cavecrew",
+      "installs": 413772
+    },
+    {
+      "repository": "flowkit-labs/skills",
+      "name": "website-builder",
+      "installs": 412725
+    },
+    {
+      "repository": "microsoft/azure-skills",
+      "name": "discover-azure-skills",
+      "installs": 411349
+    },
+    {
+      "repository": "heygen-com/hyperframes",
+      "name": "talking-head-recut",
+      "installs": 408696
+    },
+    {
+      "repository": "prime-skills/runcomfy-agent-skills",
+      "name": "ai-image-generation",
+      "installs": 405879
+    },
+    {
+      "repository": "prime-skills/runcomfy-agent-skills",
+      "name": "ai-video-generation",
+      "installs": 405649
+    },
+    {
+      "repository": "prime-skills/runcomfy-agent-skills",
+      "name": "runcomfy-cli",
+      "installs": 402755
+    },
+    {
+      "repository": "prime-skills/runcomfy-agent-skills",
+      "name": "ai-avatar-video",
+      "installs": 402580
+    },
+    {
+      "repository": "prime-skills/runcomfy-agent-skills",
+      "name": "face-swap",
+      "installs": 402418
+    },
+    {
+      "repository": "leonxlnx/taste-skill",
+      "name": "full-output-enforcement",
+      "installs": 401165
+    },
+    {
+      "repository": "prime-skills/runcomfy-agent-skills",
+      "name": "video-inpainting",
+      "installs": 400751
+    },
+    {
+      "repository": "prime-skills/runcomfy-agent-skills",
+      "name": "image-inpainting",
+      "installs": 400278
+    },
+    {
+      "repository": "prime-skills/runcomfy-agent-skills",
+      "name": "lipsync",
+      "installs": 400030
+    },
+    {
+      "repository": "prime-skills/runcomfy-agent-skills",
+      "name": "controlnet-pose",
+      "installs": 399982
+    },
+    {
+      "repository": "leonxlnx/taste-skill",
+      "name": "gpt-taste",
+      "installs": 399624
+    },
+    {
+      "repository": "prime-skills/runcomfy-agent-skills",
+      "name": "video-extend",
+      "installs": 399573
+    },
+    {
+      "repository": "prime-skills/runcomfy-agent-skills",
+      "name": "elevenlabs-music-generation",
+      "installs": 399564
+    },
+    {
+      "repository": "prime-skills/runcomfy-agent-skills",
+      "name": "image-outpainting",
+      "installs": 399296
+    },
+    {
+      "repository": "prime-skills/runcomfy-agent-skills",
+      "name": "relight",
+      "installs": 399212
+    },
+    {
+      "repository": "prime-skills/runcomfy-agent-skills",
+      "name": "video-outpainting",
+      "installs": 399105
+    },
+    {
+      "repository": "emilkowalski/skills",
+      "name": "review-animations",
+      "installs": 397819
+    },
+    {
+      "repository": "leonxlnx/taste-skill",
+      "name": "industrial-brutalist-ui",
+      "installs": 397022
+    },
+    {
+      "repository": "supabase/agent-skills",
+      "name": "supabase",
+      "installs": 396829
+    },
+    {
+      "repository": "microsoft/azure-skills",
+      "name": "azure-rbac",
+      "installs": 396677
+    },
+    {
+      "repository": "emilkowalski/skills",
+      "name": "apple-design",
+      "installs": 395348
+    },
+    {
+      "repository": "leonxlnx/taste-skill",
+      "name": "stitch-design-taste",
+      "installs": 394975
+    },
+    {
+      "repository": "prime-skills/runcomfy-agent-skills",
+      "name": "ai-music",
+      "installs": 391662
+    },
+    {
+      "repository": "prime-skills/runcomfy-agent-skills",
+      "name": "ace-step",
+      "installs": 390983
+    },
+    {
+      "repository": "leonxlnx/taste-skill",
+      "name": "brandkit",
+      "installs": 390873
+    },
+    {
+      "repository": "leonxlnx/taste-skill",
+      "name": "image-to-code",
+      "installs": 386049
+    },
+    {
+      "repository": "obra/superpowers",
+      "name": "systematic-debugging",
+      "installs": 385734
+    },
+    {
+      "repository": "lllllllama/rigorpilot-skills",
+      "name": "ai-research-explore",
+      "installs": 385028
+    },
+    {
+      "repository": "lllllllama/rigorpilot-skills",
+      "name": "analyze-project",
+      "installs": 384881
+    },
+    {
+      "repository": "lllllllama/rigorpilot-skills",
+      "name": "ai-research-reproduction",
+      "installs": 384622
+    },
+    {
+      "repository": "lllllllama/rigorpilot-skills",
+      "name": "safe-debug",
+      "installs": 384253
+    },
+    {
+      "repository": "lllllllama/rigorpilot-skills",
+      "name": "explore-code",
+      "installs": 384209
+    },
+    {
+      "repository": "lllllllama/rigorpilot-skills",
+      "name": "run-train",
+      "installs": 383942
+    },
+    {
+      "repository": "lllllllama/rigorpilot-skills",
+      "name": "explore-run",
+      "installs": 383906
+    },
+    {
+      "repository": "leonxlnx/taste-skill",
+      "name": "imagegen-frontend-web",
+      "installs": 380216
+    },
+    {
+      "repository": "leonxlnx/taste-skill",
+      "name": "imagegen-frontend-mobile",
+      "installs": 373867
+    },
+    {
+      "repository": "stablyai/orca",
+      "name": "orca-cli",
+      "installs": 371931
+    },
+    {
+      "repository": "remotion-dev/skills",
+      "name": "remotion-license",
+      "installs": 371760
+    },
+    {
+      "repository": "mattpocock/skills",
+      "name": "pr",
+      "installs": 367846
+    },
+    {
+      "repository": "larksuite/cli",
+      "name": "lark-vc-agent",
+      "installs": 366984
+    },
+    {
+      "repository": "emilkowalski/skills",
+      "name": "animation-vocabulary",
+      "installs": 366562
+    },
+    {
+      "repository": "stablyai/orca",
+      "name": "orchestration",
+      "installs": 364829
+    },
+    {
+      "repository": "microsoft/azure-skills",
+      "name": "azure-cost",
+      "installs": 362649
+    },
+    {
+      "repository": "larksuite/cli",
+      "name": "lark-apps",
+      "installs": 362178
+    },
+    {
+      "repository": "emilkowalski/skills",
+      "name": "improve-animations",
+      "installs": 358626
+    },
+    {
+      "repository": "microsoft/azure-skills",
+      "name": "azure-hosted-copilot-sdk",
+      "installs": 355277
+    },
+    {
+      "repository": "mattpocock/skills",
+      "name": "to-prd",
+      "installs": 351611
+    },
+    {
+      "repository": "obra/superpowers",
+      "name": "writing-plans",
+      "installs": 345098
+    },
+    {
+      "repository": "neondatabase/agent-skills",
+      "name": "neon-postgres",
+      "installs": 341103
+    },
+    {
+      "repository": "mattpocock/skills",
+      "name": "to-issues",
+      "installs": 339126
+    },
+    {
+      "repository": "emilkowalski/skills",
+      "name": "find-animation-opportunities",
+      "installs": 337250
+    },
+    {
+      "repository": "leonxlnx/taste-skill",
+      "name": "design-taste-frontend-v1",
+      "installs": 330449
+    },
+    {
+      "repository": "obra/superpowers",
+      "name": "verification-before-completion",
+      "installs": 324530
+    },
+    {
+      "repository": "obra/superpowers",
+      "name": "using-superpowers",
+      "installs": 323660
+    },
+    {
+      "repository": "obra/superpowers",
+      "name": "test-driven-development",
+      "installs": 321394
+    },
+    {
+      "repository": "obra/superpowers",
+      "name": "requesting-code-review",
+      "installs": 319678
+    },
+    {
+      "repository": "vercel-labs/agent-skills",
+      "name": "vercel-react-native-skills",
+      "installs": 319013
+    },
+    {
+      "repository": "emilkowalski/skills",
+      "name": "animate",
+      "installs": 313073
+    },
+    {
+      "repository": "emilkowalski/skills",
+      "name": "pick-ui-library",
+      "installs": 308528
+    },
+    {
+      "repository": "higgsfield-ai/skills",
+      "name": "higgsfield-generate",
+      "installs": 307908
+    },
+    {
+      "repository": "mattpocock/skills",
+      "name": "writing-great-skills",
+      "installs": 306780
+    },
+    {
+      "repository": "obra/superpowers",
+      "name": "executing-plans",
+      "installs": 299718
+    },
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "name": "copywriting",
+      "installs": 296629
+    },
+    {
+      "repository": "emilkowalski/skills",
+      "name": "prototype",
+      "installs": 296194
+    },
+    {
+      "repository": "neondatabase/agent-skills",
+      "name": "neon",
+      "installs": 293617
+    },
+    {
+      "repository": "obra/superpowers",
+      "name": "subagent-driven-development",
+      "installs": 292866
+    },
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "name": "seo-audit",
+      "installs": 292674
+    },
+    {
+      "repository": "larksuite/cli",
+      "name": "lark-note",
+      "installs": 288266
+    },
+    {
+      "repository": "wind-alice/alicemarket",
+      "name": "wind-mcp-skill",
+      "installs": 286844
+    },
+    {
+      "repository": "anthropics/skills",
+      "name": "pptx",
+      "installs": 283518
+    },
+    {
+      "repository": "higgsfield-ai/skills",
+      "name": "higgsfield-product-photoshoot",
+      "installs": 283479
+    },
+    {
+      "repository": "higgsfield-ai/skills",
+      "name": "higgsfield-soul-id",
+      "installs": 282171
+    },
+    {
+      "repository": "higgsfield-ai/skills",
+      "name": "higgsfield-marketplace-cards",
+      "installs": 279488
+    },
+    {
+      "repository": "obra/superpowers",
+      "name": "receiving-code-review",
+      "installs": 276323
+    },
+    {
+      "repository": "obra/superpowers",
+      "name": "dispatching-parallel-agents",
+      "installs": 271256
+    },
+    {
+      "repository": "shadcn/ui",
+      "name": "shadcn",
+      "installs": 271099
+    },
+    {
+      "repository": "obra/superpowers",
+      "name": "writing-skills",
+      "installs": 270688
+    },
+    {
+      "repository": "obra/superpowers",
+      "name": "using-git-worktrees",
+      "installs": 270336
+    },
+    {
+      "repository": "obra/superpowers",
+      "name": "finishing-a-development-branch",
+      "installs": 267492
+    },
+    {
+      "repository": "emilkowalski/skills",
+      "name": "ask-sonner",
+      "installs": 256931
+    },
+    {
+      "repository": "anthropics/skills",
+      "name": "pdf",
+      "installs": 255995
+    },
+    {
+      "repository": "uxpilot-ai/frontend-design-skill",
+      "name": "ui-design",
+      "installs": 255955
+    },
+    {
+      "repository": "emilkowalski/skills",
+      "name": "animate-expo",
+      "installs": 255868
+    },
+    {
+      "repository": "microsoft/playwright-cli",
+      "name": "playwright-cli",
+      "installs": 250027
+    },
+    {
+      "repository": "scrapegraphai/just-scrape",
+      "name": "just-scrape",
+      "installs": 245017
+    },
+    {
+      "repository": "anthropics/skills",
+      "name": "docx",
+      "installs": 243567
+    },
+    {
+      "repository": "stablyai/orca",
+      "name": "computer-use",
+      "installs": 241895
+    },
+    {
+      "repository": "anthropics/skills",
+      "name": "webapp-testing",
+      "installs": 240022
+    },
+    {
+      "repository": "vercel-labs/agent-skills",
+      "name": "deploy-to-vercel",
+      "installs": 235715
+    },
+    {
+      "repository": "emilkowalski/skills",
+      "name": "write-swift",
+      "installs": 233553
+    },
+    {
+      "repository": "vercel-labs/agent-skills",
+      "name": "vercel-react-view-transitions",
+      "installs": 233551
+    },
+    {
+      "repository": "mattpocock/skills",
+      "name": "diagnose",
+      "installs": 227604
+    },
+    {
+      "repository": "sentry/dev",
+      "name": "sentry-cli",
+      "installs": 226586
+    },
+    {
+      "repository": "anthropics/skills",
+      "name": "xlsx",
+      "installs": 222928
+    },
+    {
+      "repository": "101-skills/superpowers",
+      "name": "agent-browser",
+      "installs": 222026
+    },
+    {
+      "repository": "higgsfield-ai/skills",
+      "name": "higgsfield-websites",
+      "installs": 221424
+    },
+    {
+      "repository": "mattpocock/skills",
+      "name": "write-a-skill",
+      "installs": 219753
+    },
+    {
+      "repository": "mattpocock/skills",
+      "name": "zoom-out",
+      "installs": 219159
+    },
+    {
+      "repository": "mattpocock/skills",
+      "name": "caveman",
+      "installs": 214575
+    },
+    {
+      "repository": "remotion-dev/skills",
+      "name": "remotion-elements",
+      "installs": 213390
+    },
+    {
+      "repository": "emilkowalski/skills",
+      "name": "mobile-native",
+      "installs": 213147
+    },
+    {
+      "repository": "higgsfield-ai/skills",
+      "name": "higgsfield-video-explainer",
+      "installs": 210004
+    },
+    {
+      "repository": "mattpocock/skills",
+      "name": "design-an-interface",
+      "installs": 209101
+    },
+    {
+      "repository": "tt-a1i/archify",
+      "name": "archify",
+      "installs": 208375
+    },
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "name": "content-strategy",
+      "installs": 208316
+    },
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "name": "marketing-psychology",
+      "installs": 206892
+    },
+    {
+      "repository": "antibrow/anti-detect-browser-skills",
+      "name": "anti-detect-browser",
+      "installs": 205484
+    },
+    {
+      "repository": "mattpocock/skills",
+      "name": "chief-of-staff",
+      "installs": 203389
+    },
+    {
+      "repository": "mattpocock/skills",
+      "name": "request-refactor-plan",
+      "installs": 202669
+    },
+    {
+      "repository": "firebase/agent-skills",
+      "name": "firebase-basics",
+      "installs": 202183
+    },
+    {
+      "repository": "firebase/agent-skills",
+      "name": "firebase-auth-basics",
+      "installs": 201068
+    },
+    {
+      "repository": "mattpocock/skills",
+      "name": "qa",
+      "installs": 198904
+    },
+    {
+      "repository": "mattpocock/skills",
+      "name": "ubiquitous-language",
+      "installs": 197426
+    },
+    {
+      "repository": "shadcn-ui/ui",
+      "name": "shadcn",
+      "installs": 197252
+    },
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "name": "ai-seo",
+      "installs": 196309
+    },
+    {
+      "repository": "firebase/agent-skills",
+      "name": "firebase-hosting-basics",
+      "installs": 196000
+    },
+    {
+      "repository": "mattpocock/skills",
+      "name": "obsidian-vault",
+      "installs": 195739
+    },
+    {
+      "repository": "cloudflare/skills",
+      "name": "cloudflare",
+      "installs": 195730
+    },
+    {
+      "repository": "firebase/agent-skills",
+      "name": "firebase-app-hosting-basics",
+      "installs": 195100
+    },
+    {
+      "repository": "firebase/agent-skills",
+      "name": "firebase-data-connect",
+      "installs": 194072
+    },
+    {
+      "repository": "emilkowalski/skills",
+      "name": "break-ui",
+      "installs": 193349
+    },
+    {
+      "repository": "mattpocock/skills",
+      "name": "edit-article",
+      "installs": 192004
+    },
+    {
+      "repository": "vercel-labs/agent-skills",
+      "name": "vercel-cli-with-tokens",
+      "installs": 190622
+    },
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "name": "copy-editing",
+      "installs": 189628
+    },
+    {
+      "repository": "higgsfield-ai/skills",
+      "name": "higgsfield-youtube-thumbnail",
+      "installs": 189107
+    },
+    {
+      "repository": "higgsfield-ai/skills",
+      "name": "higgsfield-brandkit",
+      "installs": 188054
+    },
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "name": "programmatic-seo",
+      "installs": 186065
+    },
+    {
+      "repository": "cloudflare/skills",
+      "name": "wrangler",
+      "installs": 185560
+    },
+    {
+      "repository": "magentosh/superpowers",
+      "name": "agent-browser",
+      "installs": 184900
+    },
+    {
+      "repository": "qu-skills/superpowers",
+      "name": "agent-browser",
+      "installs": 182954
+    },
+    {
+      "repository": "cloudflare/skills",
+      "name": "workers-best-practices",
+      "installs": 182941
+    },
+    {
+      "repository": "beltsh/superpowers",
+      "name": "agent-browser",
+      "installs": 182675
+    },
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "name": "marketing-ideas",
+      "installs": 181584
+    },
+    {
+      "repository": "dietrichgebert/ponytail",
+      "name": "ponytail",
+      "installs": 179364
+    },
+    {
+      "repository": "skills-shell/superpowers",
+      "name": "agent-browser",
+      "installs": 178448
+    },
+    {
+      "repository": "antibrow/anti-detect-browser-skills",
+      "name": "multi-account-isolation",
+      "installs": 174919
+    },
+    {
+      "repository": "antibrow/anti-detect-browser-skills",
+      "name": "browser-mcp-agent",
+      "installs": 174873
+    },
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "name": "ad-creative",
+      "installs": 174323
+    },
+    {
+      "repository": "uizze/uizze",
+      "name": "image-to-ui",
+      "installs": 171400
+    },
+    {
+      "repository": "autonnel/autonnel-skills",
+      "name": "landing-page-conversion-audit",
+      "installs": 170015
+    },
+    {
+      "repository": "nutlope/hallmark",
+      "name": "hallmark",
+      "installs": 169496
+    },
+    {
+      "repository": "vercel-labs/agent-skills",
+      "name": "vercel-optimize",
+      "installs": 168137
+    },
+    {
+      "repository": "prisma/skills",
+      "name": "prisma-orm-setup",
+      "installs": 167840
+    },
+    {
+      "repository": "autonnel/autonnel-skills",
+      "name": "sales-funnel-blueprint",
+      "installs": 167658
+    },
+    {
+      "repository": "autonnel/autonnel-skills",
+      "name": "server-side-conversion-tracking",
+      "installs": 167202
+    },
+    {
+      "repository": "autonnel/autonnel-skills",
+      "name": "post-purchase-upsell-flow",
+      "installs": 167150
+    },
+    {
+      "repository": "autonnel/autonnel-skills",
+      "name": "funnel-platform-picker",
+      "installs": 167141
+    },
+    {
+      "repository": "liarjsdev/liarjs-skills",
+      "name": "browser-fingerprint-audit",
+      "installs": 167039
+    },
+    {
+      "repository": "liarjsdev/liarjs-skills",
+      "name": "playwright-stealth-verify",
+      "installs": 166997
+    },
+    {
+      "repository": "autonnel/autonnel-skills",
+      "name": "self-hosted-funnel-launch",
+      "installs": 166994
+    },
+    {
+      "repository": "liarjsdev/liarjs-skills",
+      "name": "fingerprint-ci-gate",
+      "installs": 166906
+    },
+    {
+      "repository": "liarjsdev/liarjs-skills",
+      "name": "fingerprint-failure-triage",
+      "installs": 166830
+    },
+    {
+      "repository": "emilkowalski/skills",
+      "name": "animation-performance",
+      "installs": 166550
+    },
+    {
+      "repository": "vercel-labs/agent-skills",
+      "name": "writing-guidelines",
+      "installs": 165864
+    },
+    {
+      "repository": "firebase/agent-skills",
+      "name": "firebase-security-rules-auditor",
+      "installs": 165252
+    },
+    {
+      "repository": "cloudflare/skills",
+      "name": "web-perf",
+      "installs": 163748
+    },
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "name": "cold-email",
+      "installs": 163538
+    },
+    {
+      "repository": "cloudflare/skills",
+      "name": "durable-objects",
+      "installs": 163323
+    },
+    {
+      "repository": "juliusbrussee/caveman",
+      "name": "caveman-explore",
+      "installs": 161895
+    },
+    {
+      "repository": "firebase/agent-skills",
+      "name": "firebase-firestore",
+      "installs": 161738
+    },
+    {
+      "repository": "anthropics/skills",
+      "name": "mcp-builder",
+      "installs": 161321
+    },
+    {
+      "repository": "firebase/agent-skills",
+      "name": "firebase-ai-logic-basics",
+      "installs": 161125
+    },
+    {
+      "repository": "juliusbrussee/caveman",
+      "name": "safe-refactor",
+      "installs": 160711
+    },
+    {
+      "repository": "juliusbrussee/caveman",
+      "name": "caveman-learn",
+      "installs": 160471
+    },
+    {
+      "repository": "juliusbrussee/caveman",
+      "name": "caveman-optimize",
+      "installs": 159552
+    },
+    {
+      "repository": "juliusbrussee/caveman",
+      "name": "investigate-first",
+      "installs": 159494
+    },
+    {
+      "repository": "juliusbrussee/caveman",
+      "name": "verify-and-stop",
+      "installs": 158826
+    },
+    {
+      "repository": "juliusbrussee/caveman",
+      "name": "surgical-patch",
+      "installs": 158782
+    },
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "name": "site-architecture",
+      "installs": 158487
+    },
+    {
+      "repository": "anthropics/skills",
+      "name": "canvas-design",
+      "installs": 158468
+    },
+    {
+      "repository": "cloudflare/skills",
+      "name": "agents-sdk",
+      "installs": 158345
+    },
+    {
+      "repository": "juliusbrussee/caveman",
+      "name": "lean-build",
+      "installs": 158245
+    },
+    {
+      "repository": "juliusbrussee/caveman",
+      "name": "caveman-evidence-review",
+      "installs": 157850
+    },
+    {
+      "repository": "cloudflare/security-audit-skill",
+      "name": "security-audit",
+      "installs": 157742
+    },
+    {
+      "repository": "juliusbrussee/caveman",
+      "name": "caveman-discover",
+      "installs": 157657
+    },
+    {
+      "repository": "juliusbrussee/caveman",
+      "name": "caveman-manage",
+      "installs": 157431
+    },
+    {
+      "repository": "juliusbrussee/caveman",
+      "name": "migration",
+      "installs": 157205
+    },
+    {
+      "repository": "firebase/agent-skills",
+      "name": "firebase-crashlytics",
+      "installs": 157165
+    },
+    {
+      "repository": "juliusbrussee/caveman",
+      "name": "caveman-setup",
+      "installs": 156640
+    },
+    {
+      "repository": "firebase/agent-skills",
+      "name": "xcode-project-setup",
+      "installs": 156034
+    },
+    {
+      "repository": "microsoft/azure-skills",
+      "name": "azure-cost-optimization",
+      "installs": 155407
+    },
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "name": "sales-enablement",
+      "installs": 153220
+    },
+    {
+      "repository": "cloudflare/skills",
+      "name": "cloudflare-email-service",
+      "installs": 152782
+    },
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "name": "churn-prevention",
+      "installs": 152780
+    },
+    {
+      "repository": "convex/agent-skills",
+      "name": "convex-create-component",
+      "installs": 151847
+    },
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "name": "customer-research",
+      "installs": 151516
+    },
+    {
+      "repository": "101-skills/superpowers",
+      "name": "web-search",
+      "installs": 149104
+    },
+    {
+      "repository": "101-skills/superpowers",
+      "name": "remotion-render",
+      "installs": 148370
+    },
+    {
+      "repository": "101-skills/superpowers",
+      "name": "agent-tools",
+      "installs": 148327
+    },
+    {
+      "repository": "101-skills/superpowers",
+      "name": "infsh-cli",
+      "installs": 148324
+    },
+    {
+      "repository": "101-skills/superpowers",
+      "name": "python-executor",
+      "installs": 148308
+    },
+    {
+      "repository": "firebase/agent-skills",
+      "name": "firebase-remote-config-basics",
+      "installs": 146603
+    },
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "name": "lead-magnets",
+      "installs": 146131
+    },
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "name": "revops",
+      "installs": 144990
+    },
+    {
+      "repository": "cloudflare/skills",
+      "name": "cloudflare-one",
+      "installs": 144414
+    },
+    {
+      "repository": "convex/agent-skills",
+      "name": "convex-quickstart",
+      "installs": 144286
+    },
+    {
+      "repository": "cloudflare/skills",
+      "name": "turnstile-spin",
+      "installs": 143481
+    },
+    {
+      "repository": "heygen-com/hyperframes",
+      "name": "hyperframes-media",
+      "installs": 141734
+    },
+    {
+      "repository": "cloudflare/skills",
+      "name": "cloudflare-one-migrations",
+      "installs": 139352
+    },
+    {
+      "repository": "better-auth/skills",
+      "name": "better-auth-best-practices",
+      "installs": 138254
+    },
+    {
+      "repository": "anthropics/skills",
+      "name": "web-artifacts-builder",
+      "installs": 134215
+    },
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "name": "cro",
+      "installs": 133784
+    },
+    {
+      "repository": "arvindrk/extract-design-system",
+      "name": "extract-design-system",
+      "installs": 133571
+    },
+    {
+      "repository": "anthropics/skills",
+      "name": "brand-guidelines",
+      "installs": 132919
+    },
+    {
+      "repository": "bankai-skills/superpowers",
+      "name": "agent-browser",
+      "installs": 132690
+    },
+    {
+      "repository": "solana-foundation/solana-dev-skill",
+      "name": "solana-dev",
+      "installs": 131227
+    },
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "name": "competitor-profiling",
+      "installs": 129729
+    },
+    {
+      "repository": "convex/agent-skills",
+      "name": "convex",
+      "installs": 129239
+    },
+    {
+      "repository": "mastra-ai/skills",
+      "name": "mastra",
+      "installs": 129108
+    },
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "name": "social",
+      "installs": 128724
+    },
+    {
+      "repository": "its-a-skill-issue/superpowers",
+      "name": "agent-browser",
+      "installs": 126253
+    },
+    {
+      "repository": "intellectronica/agent-skills",
+      "name": "notion-api",
+      "installs": 125746
+    },
+    {
+      "repository": "mcollina/skills",
+      "name": "fastify-best-practices",
+      "installs": 125350
+    },
+    {
+      "repository": "spillwavesolutions/design-doc-mermaid",
+      "name": "design-doc-mermaid",
+      "installs": 124717
+    },
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "name": "product-marketing",
+      "installs": 123914
+    },
+    {
+      "repository": "currents-dev/playwright-best-practices-skill",
+      "name": "playwright-best-practices",
+      "installs": 123812
+    },
+    {
+      "repository": "magentosh/superpowers",
+      "name": "web-search",
+      "installs": 123225
+    },
+    {
+      "repository": "magentosh/superpowers",
+      "name": "agent-tools",
+      "installs": 123173
+    },
+    {
+      "repository": "magentosh/superpowers",
+      "name": "remotion-render",
+      "installs": 123167
+    },
+    {
+      "repository": "magentosh/superpowers",
+      "name": "python-executor",
+      "installs": 123156
+    },
+    {
+      "repository": "greensock/gsap-skills",
+      "name": "gsap-core",
+      "installs": 123104
+    },
+    {
+      "repository": "magentosh/superpowers",
+      "name": "infsh-cli",
+      "installs": 123001
+    },
+    {
+      "repository": "qu-skills/superpowers",
+      "name": "agent-tools",
+      "installs": 121967
+    },
+    {
+      "repository": "qu-skills/superpowers",
+      "name": "infsh-cli",
+      "installs": 121961
+    },
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "name": "community-marketing",
+      "installs": 121915
+    },
+    {
+      "repository": "qu-skills/superpowers",
+      "name": "remotion-render",
+      "installs": 121886
+    },
+    {
+      "repository": "qu-skills/superpowers",
+      "name": "web-search",
+      "installs": 121880
+    },
+    {
+      "repository": "qu-skills/superpowers",
+      "name": "python-executor",
+      "installs": 121844
+    },
+    {
+      "repository": "beltsh/superpowers",
+      "name": "web-search",
+      "installs": 121440
+    },
+    {
+      "repository": "beltsh/superpowers",
+      "name": "python-executor",
+      "installs": 121437
+    },
+    {
+      "repository": "beltsh/superpowers",
+      "name": "agent-tools",
+      "installs": 121433
+    },
+    {
+      "repository": "beltsh/superpowers",
+      "name": "remotion-render",
+      "installs": 121432
+    },
+    {
+      "repository": "beltsh/superpowers",
+      "name": "infsh-cli",
+      "installs": 121430
+    },
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "name": "video",
+      "installs": 121113
+    },
+    {
+      "repository": "googlechrome/modern-web-guidance",
+      "name": "modern-web-guidance",
+      "installs": 121015
+    },
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "name": "image",
+      "installs": 120437
+    },
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "name": "analytics",
+      "installs": 120071
+    },
+    {
+      "repository": "skills-shell/superpowers",
+      "name": "python-executor",
+      "installs": 119412
+    },
+    {
+      "repository": "skills-shell/superpowers",
+      "name": "remotion-render",
+      "installs": 119324
+    },
+    {
+      "repository": "skills-shell/superpowers",
+      "name": "infsh-cli",
+      "installs": 119316
+    },
+    {
+      "repository": "skills-shell/superpowers",
+      "name": "agent-tools",
+      "installs": 119270
+    },
+    {
+      "repository": "skills-shell/superpowers",
+      "name": "web-search",
+      "installs": 119218
+    },
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "name": "ads",
+      "installs": 119132
+    },
+    {
+      "repository": "2dmurali/review-loop-skill",
+      "name": "review-loop",
+      "installs": 119053
+    },
+    {
+      "repository": "nrwl/nx-ai-agents-config",
+      "name": "nx-workspace",
+      "installs": 118778
+    },
+    {
+      "repository": "cloudflare/skills",
+      "name": "sandbox-stable",
+      "installs": 118185
+    },
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "name": "pricing",
+      "installs": 118169
+    },
+    {
+      "repository": "anthropics/skills",
+      "name": "theme-factory",
+      "installs": 117724
+    },
+    {
+      "repository": "greensock/gsap-skills",
+      "name": "gsap-scrolltrigger",
+      "installs": 117575
+    },
+    {
+      "repository": "cloudflare/skills",
+      "name": "sandbox-next",
+      "installs": 117269
+    },
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "name": "directory-submissions",
+      "installs": 117265
+    },
+    {
+      "repository": "cloudflare/skills",
+      "name": "sandbox-migrate-to-next",
+      "installs": 117146
+    },
+    {
+      "repository": "anthropics/skills",
+      "name": "doc-coauthoring",
+      "installs": 116385
+    },
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "name": "schema",
+      "installs": 116260
+    },
+    {
+      "repository": "emilkowalski/skills",
+      "name": "remove-animations",
+      "installs": 114391
+    },
+    {
+      "repository": "greensock/gsap-skills",
+      "name": "gsap-timeline",
+      "installs": 114209
+    },
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "name": "launch",
+      "installs": 113089
+    },
+    {
+      "repository": "greensock/gsap-skills",
+      "name": "gsap-performance",
+      "installs": 112919
+    },
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "name": "emails",
+      "installs": 112742
+    },
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "name": "competitors",
+      "installs": 111674
+    },
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "name": "co-marketing",
+      "installs": 111477
+    },
+    {
+      "repository": "addyosmani/agent-skills",
+      "name": "code-review-and-quality",
+      "installs": 110898
+    },
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "name": "ab-testing",
+      "installs": 110663
+    },
+    {
+      "repository": "wshobson/agents",
+      "name": "typescript-advanced-types",
+      "installs": 110337
+    },
+    {
+      "repository": "stripe/ai",
+      "name": "stripe-best-practices",
+      "installs": 110128
+    },
+    {
+      "repository": "anthropics/skills",
+      "name": "algorithmic-art",
+      "installs": 109253
+    },
+    {
+      "repository": "greensock/gsap-skills",
+      "name": "gsap-plugins",
+      "installs": 109057
+    },
+    {
+      "repository": "browser-act/skills",
+      "name": "browser-act",
+      "installs": 108756
+    },
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "name": "aso",
+      "installs": 107779
+    },
+    {
+      "repository": "addyosmani/agent-skills",
+      "name": "security-and-hardening",
+      "installs": 107777
+    },
+    {
+      "repository": "greensock/gsap-skills",
+      "name": "gsap-react",
+      "installs": 107519
+    },
+    {
+      "repository": "microsoft/azure-skills",
+      "name": "azure-appservice-deploy",
+      "installs": 107377
+    },
+    {
+      "repository": "obsidianmd/obsidian-skills",
+      "name": "obsidian-markdown",
+      "installs": 107240
+    },
+    {
+      "repository": "prime-skills/runcomfy-agent-skills",
+      "name": "gpt-image-2",
+      "installs": 106918
+    },
+    {
+      "repository": "firecrawl/cli",
+      "name": "firecrawl",
+      "installs": 106489
+    },
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "name": "onboarding",
+      "installs": 106325
+    },
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "name": "free-tools",
+      "installs": 105396
+    },
+    {
+      "repository": "typesafe-ai/skills",
+      "name": "typesafe-ai",
+      "installs": 105208
+    },
+    {
+      "repository": "greensock/gsap-skills",
+      "name": "gsap-utils",
+      "installs": 105018
+    },
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "name": "referrals",
+      "installs": 104471
+    },
+    {
+      "repository": "emilkowalski/skills",
+      "name": "choreograph",
+      "installs": 103843
+    },
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "name": "signup",
+      "installs": 103511
+    },
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "name": "marketing-plan",
+      "installs": 103191
+    },
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "name": "paywalls",
+      "installs": 102474
+    },
+    {
+      "repository": "addyosmani/agent-skills",
+      "name": "frontend-ui-engineering",
+      "installs": 102458
+    },
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "name": "popups",
+      "installs": 101811
+    },
+    {
+      "repository": "browser-use/browser-use",
+      "name": "browser-use",
+      "installs": 101806
+    },
+    {
+      "repository": "whytryharder/superpowers",
+      "name": "ai-image-generation",
+      "installs": 101543
+    },
+    {
+      "repository": "whytryharder/superpowers",
+      "name": "twitter-automation",
+      "installs": 101494
+    },
+    {
+      "repository": "whytryharder/superpowers",
+      "name": "ai-avatar-video",
+      "installs": 101403
+    },
+    {
+      "repository": "whytryharder/superpowers",
+      "name": "ai-video-generation",
+      "installs": 101373
+    },
+    {
+      "repository": "greensock/gsap-skills",
+      "name": "gsap-frameworks",
+      "installs": 100617
+    },
+    {
+      "repository": "vercel/turborepo",
+      "name": "turborepo",
+      "installs": 100049
+    },
+    {
+      "repository": "larksuite/cli",
+      "name": "lark-meeting",
+      "installs": 99896
+    },
+    {
+      "repository": "herdrdev/herdr",
+      "name": "herdr",
+      "installs": 99739
+    },
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "name": "prospecting",
+      "installs": 99608
+    },
+    {
+      "repository": "dietrichgebert/ponytail",
+      "name": "ponytail-review",
+      "installs": 99205
+    },
+    {
+      "repository": "addyosmani/agent-skills",
+      "name": "performance-optimization",
+      "installs": 98896
+    },
+    {
+      "repository": "addyosmani/agent-skills",
+      "name": "spec-driven-development",
+      "installs": 97795
+    },
+    {
+      "repository": "anthropics/skills",
+      "name": "internal-comms",
+      "installs": 97494
+    },
+    {
+      "repository": "heygen-com/hyperframes",
+      "name": "website-to-video",
+      "installs": 97357
+    },
+    {
+      "repository": "addyosmani/agent-skills",
+      "name": "documentation-and-adrs",
+      "installs": 96326
+    },
+    {
+      "repository": "addyosmani/agent-skills",
+      "name": "api-and-interface-design",
+      "installs": 96298
+    },
+    {
+      "repository": "addyosmani/agent-skills",
+      "name": "planning-and-task-breakdown",
+      "installs": 96246
+    },
+    {
+      "repository": "addyosmani/agent-skills",
+      "name": "code-simplification",
+      "installs": 96036
+    },
+    {
+      "repository": "obsidianmd/obsidian-skills",
+      "name": "obsidian-cli",
+      "installs": 95800
+    },
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "name": "sms",
+      "installs": 95359
+    },
+    {
+      "repository": "addyosmani/agent-skills",
+      "name": "debugging-and-error-recovery",
+      "installs": 94997
+    },
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "name": "offers",
+      "installs": 94722
+    },
+    {
+      "repository": "convex/agent-skills",
+      "name": "convex-performance-audit",
+      "installs": 94263
+    },
+    {
+      "repository": "convex/agent-skills",
+      "name": "convex-setup-auth",
+      "installs": 93853
+    },
+    {
+      "repository": "convex/agent-skills",
+      "name": "convex-migration-helper",
+      "installs": 93834
+    },
+    {
+      "repository": "agentix-cloud/skills",
+      "name": "agentix-ceo",
+      "installs": 93590
+    },
+    {
+      "repository": "addyosmani/agent-skills",
+      "name": "test-driven-development",
+      "installs": 93424
+    },
+    {
+      "repository": "addyosmani/agent-skills",
+      "name": "context-engineering",
+      "installs": 93282
+    },
+    {
+      "repository": "addyosmani/agent-skills",
+      "name": "incremental-implementation",
+      "installs": 93042
+    },
+    {
+      "repository": "cloudflare/skills",
+      "name": "nextjs-on-cloudflare",
+      "installs": 92741
+    },
+    {
+      "repository": "emilkowalski/skills",
+      "name": "gestures",
+      "installs": 92461
+    },
+    {
+      "repository": "heygen-com/hyperframes",
+      "name": "gsap",
+      "installs": 92071
+    },
+    {
+      "repository": "anthropics/skills",
+      "name": "claude-api",
+      "installs": 91955
+    },
+    {
+      "repository": "anthropics/skills",
+      "name": "slack-gif-creator",
+      "installs": 91644
+    },
+    {
+      "repository": "googleworkspace/cli",
+      "name": "gws-gmail",
+      "installs": 91404
+    },
+    {
+      "repository": "obsidianmd/obsidian-skills",
+      "name": "obsidian-bases",
+      "installs": 90820
+    },
+    {
+      "repository": "addyosmani/agent-skills",
+      "name": "git-workflow-and-versioning",
+      "installs": 90737
+    },
+    {
+      "repository": "bankai-skills/superpowers",
+      "name": "python-executor",
+      "installs": 89942
+    },
+    {
+      "repository": "mattpocock/skills",
+      "name": "review",
+      "installs": 89890
+    },
+    {
+      "repository": "addyosmani/agent-skills",
+      "name": "idea-refine",
+      "installs": 89480
+    },
+    {
+      "repository": "heygen-com/hyperframes",
+      "name": "website-to-hyperframes",
+      "installs": 89315
+    },
+    {
+      "repository": "addyosmani/agent-skills",
+      "name": "browser-testing-with-devtools",
+      "installs": 89272
+    },
+    {
+      "repository": "addyosmani/agent-skills",
+      "name": "using-agent-skills",
+      "installs": 89018
+    },
+    {
+      "repository": "addyosmani/agent-skills",
+      "name": "source-driven-development",
+      "installs": 88896
+    },
+    {
+      "repository": "addyosmani/agent-skills",
+      "name": "ci-cd-and-automation",
+      "installs": 88827
+    },
+    {
+      "repository": "addyosmani/agent-skills",
+      "name": "interview-me",
+      "installs": 88811
+    },
+    {
+      "repository": "bankai-skills/superpowers",
+      "name": "web-search",
+      "installs": 88728
+    },
+    {
+      "repository": "bankai-skills/superpowers",
+      "name": "agent-tools",
+      "installs": 88707
+    },
+    {
+      "repository": "bankai-skills/superpowers",
+      "name": "infsh-cli",
+      "installs": 88706
+    },
+    {
+      "repository": "addyosmani/agent-skills",
+      "name": "shipping-and-launch",
+      "installs": 88694
+    },
+    {
+      "repository": "bankai-skills/superpowers",
+      "name": "remotion-render",
+      "installs": 88625
+    },
+    {
+      "repository": "addyosmani/agent-skills",
+      "name": "doubt-driven-development",
+      "installs": 87467
+    },
+    {
+      "repository": "addyosmani/agent-skills",
+      "name": "deprecation-and-migration",
+      "installs": 87315
+    },
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "name": "public-relations",
+      "installs": 86562
+    },
+    {
+      "repository": "firecrawl/cli",
+      "name": "firecrawl-search",
+      "installs": 86508
+    },
+    {
+      "repository": "microsoft/azure-skills",
+      "name": "azure-observability",
+      "installs": 86214
+    },
+    {
+      "repository": "addyosmani/agent-skills",
+      "name": "observability-and-instrumentation",
+      "installs": 85714
+    },
+    {
+      "repository": "firecrawl/cli",
+      "name": "firecrawl-scrape",
+      "installs": 85550
+    },
+    {
+      "repository": "amplitude/mcp-marketplace",
+      "name": "add-analytics-instrumentation",
+      "installs": 85408
+    },
+    {
+      "repository": "amplitude/mcp-marketplace",
+      "name": "diff-intake",
+      "installs": 85327
+    },
+    {
+      "repository": "amplitude/mcp-marketplace",
+      "name": "discover-analytics-patterns",
+      "installs": 85321
+    },
+    {
+      "repository": "browser-act/skills",
+      "name": "browser-act-skill-forge",
+      "installs": 85294
+    },
+    {
+      "repository": "amplitude/mcp-marketplace",
+      "name": "discover-event-surfaces",
+      "installs": 85291
+    },
+    {
+      "repository": "amplitude/mcp-marketplace",
+      "name": "instrument-events",
+      "installs": 85245
+    }
+  ]
+}
