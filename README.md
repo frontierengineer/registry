@@ -13,6 +13,8 @@ The Registry is files, not a server. Frontier's Host reads them anonymously from
 | `index.json` | the pipeline, and `report` by hand | `{ report, applications: [{ id, title, description, color, latest: { hash, listedAt, flags } }] }`: every listed Application at its latest Release, holding only what Browse shows and filters on, and `report`, the address where an install reports an Application. Every Host downloads it to browse, so it carries no contributions: those stay in `applications/<id>.json`, which a Host reads when it installs, resolves or checks for an update. The pipeline rebuilds `applications` and keeps every other field. |
 | `checks/<commit hash>.json` | the pipeline | `{ repository, commitHash, outcome, reason, checkedAt }`: what the pipeline concluded of a commit, `listed` or `rejected` with the reason. |
 | `blocklist.json` | a maintainer, by hand | `{ applications: [{ id, reason }], releases: [{ id, hash, reason }], publishers: [{ publisher, reason }] }` |
+| `popular/mcp-servers.json` | the Popular workflow, daily | `{ builtAt, servers: [{ icon, server }] }`: the 300 most popular servers of the official MCP Registry, the most first, each as its `server.json` there, with a logo that answered when the list was built, or empty. Frontier opens its MCP servers on them; every other server it still lists by name and finds by searching. |
+| `popular/skills.json` | the Popular workflow, daily | `{ builtAt, skills: [{ repository, name, installs }] }`: the Skills skills.sh's front page shows as installed most, the most first. |
 | `platform.json` | Frontier's release workflow | `{ builds: [{ buildId, publishedAt }] }`: the Platform builds published, one entry for each build of Frontier's main branch it publishes, pushed with a deploy key, so a Release is placed against them. |
 
 An id is its repository's: `github.com/<owner>/<name>`. A Release is
@@ -35,6 +37,19 @@ The source digest is the SHA-256 of one record per regular file, in the order of
 A key a Release or an Application file holds that a Host does not know is read past, so adding a field never stops an installation that predates it.
 
 A Release is a commit and nothing else. It has no version number: when the Registry listed it places it before or after another Release and every Platform build. That is the time the Registry listed its hash, never the commit's own timestamp. Once listed, a Release is never changed or removed.
+
+## How the popularity lists are built
+
+`node pipeline/bin/popular.mjs --root .` builds both from public sources, with no token and no person choosing what is on them. A Host that finds a list missing, malformed or over 30 days old does without it and says so.
+
+An MCP server's score is the larger of `log10(1 + D)` and `log10(1 + 10 S)`.
+
+- `D` is the weekly downloads of the npm and PyPI packages it names, each shared among the servers that name it. PyPI's are known for its 15,000 most downloaded packages; any other counts for none.
+- `S` is the stars of its GitHub repository, shared among the servers that name it. They count only where the server's name, which the MCP Registry checked, proves the repository is its publisher's: `io.github.<owner>/…` for `<owner>`'s repositories, and a domain's name for a repository whose homepage GitHub holds on that domain.
+- A package or repository whose own name does not say MCP holds far more than the server, so a hundredth of its count is taken.
+- One publisher has at most five servers on the list.
+
+A list under half as long as the one before it is refused, and a source that fails leaves the list as it was; either ends the run with an error.
 
 ## How a listing gets in
 

@@ -1,0 +1,91 @@
+# Builds the popularity lists, popular/mcp-servers.json and popular/skills.json,
+# once a day, and lands each that changed on the default branch. Two jobs, each
+# holding only what it needs:
+#   build  a read-only token it never uses: the public sources asked with none,
+#          the lists handed on as files
+#   land   the deploy key: the two files, and nothing else, committed
+# A list that could not be built stays as it was, the other still lands, and the
+# run ends red.
+name: Popular
+
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: popular
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    permissions:
+      contents: read
+    outputs:
+      outcome: ${{ steps.build.outcome }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 24
+
+      - name: Build both lists
+        id: build
+        continue-on-error: true
+        run: node --max-old-space-size=4096 pipeline/bin/popular.mjs --root . --print 50
+
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: popular
+          path: popular/*.json
+          if-no-files-found: error
+          retention-days: 7
+
+  land:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          ssh-key: ${{ secrets.REGISTRY_LAND_KEY }}
+
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: popular
+          path: ${{ runner.temp }}/popular
+
+      - name: Land what changed
+        env:
+          BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          mkdir -p popular
+          for list in mcp-servers skills; do
+            if [ -f "$RUNNER_TEMP/popular/$list.json" ]; then cp "$RUNNER_TEMP/popular/$list.json" "popular/$list.json"; fi
+          done
+          git add popular
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "frontier-registry[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit --quiet -m "popular: the lists of $(date -u +%Y-%m-%d)"
+          for attempt in 1 2 3; do
+            git pull --quiet --rebase origin "$BRANCH"
+            if git push --quiet origin "HEAD:$BRANCH"; then exit 0; fi
+          done
+          exit 1
+
+      - name: Say a list that could not be built
+        if: always() && needs.build.outputs.outcome != 'success'
+        run: |
+          echo "A list could not be built; the build job says which and why."
+          exit 1
