@@ -348,6 +348,106 @@
           }
         }
       }
+    },
+    {
+      "hash": "46dca718d322bff88a184a39067ca1362e3f8fb8",
+      "sourceSha256": "e4f1cca559b98d40c64474a68c0ec63aaff13e28656e622b8ac2fe77ab038a3d",
+      "listedAt": "2026-12-22T19:57:18.000Z",
+      "flags": [
+        "network",
+        "processes",
+        "filesystem"
+      ],
+      "platformBuild": "8bb7c3f87a6d4adf87cf6a68fae04db25f96109a",
+      "contributions": {
+        "id": "github.com/frontierengineer/application-transcription",
+        "title": "Transcription",
+        "color": "#0ea5e9",
+        "description": "Transcribes what is said into a surface's microphone on your own workers, with nothing sent anywhere else: Whisper base.en hears English by default, and Whisper small.en, Whisper distil-large-v3, Moonshine base and Parakeet TDT 0.6B v2 can be chosen instead. Choose it in the Speech tab of Settings; it downloads its model to the worker it runs on the first time, about 160 MB for Whisper base.en.",
+        "surface": {
+          "panels": [
+            {
+              "id": "activity",
+              "title": "Transcription activity",
+              "description": "What Transcription hears on each worker, as it happens: speech starting and ending, each partial and final text, what waits its turn, the time from the end of speech to its final text, any failure, and getting its model ready.",
+              "icon": [
+                {
+                  "d": "M3 12h4l3-8 4 16 3-8h4",
+                  "kind": "outline"
+                }
+              ],
+              "minWidth": 320,
+              "minHeight": 240
+            },
+            {
+              "id": "decoding",
+              "title": "Transcription decoding",
+              "description": "The steady stream behind Transcription on each worker: the audio arriving, summed up once a second, and each decode of it with how long it took and its real-time factor.",
+              "icon": [
+                {
+                  "d": "M3 17.5a9 9 0 0 1 18 0M12 17.5l4-6",
+                  "kind": "outline"
+                }
+              ],
+              "minWidth": 320,
+              "minHeight": 240
+            },
+            {
+              "id": "history",
+              "title": "Dictation history",
+              "description": "Everything dictated, on any Surface, newest first: whether it was typed, not typed and why, or cut short by another listener or a failure, each to insert at the cursor, copy or delete.",
+              "icon": [
+                {
+                  "d": "M12 8v4l3 2M3.05 11a9 9 0 1 1 .5 4M3 4v7h7",
+                  "kind": "outline"
+                }
+              ],
+              "minWidth": 320,
+              "minHeight": 240
+            }
+          ],
+          "actions": [
+            {
+              "id": "dictate",
+              "title": "Start or stop dictation",
+              "description": "Starts dictation on this Surface, typing nothing while the person speaks; run again, it stops and types everything said, once, at the cursor, into whatever has focus, as one line with no Turn. What it heard is kept in Dictation history, whatever took it. Only a person starts it, at a Workstation, so an agent's call is refused."
+            }
+          ],
+          "keybindings": [
+            {
+              "chord": "cmd+shift+space",
+              "actionId": "dictate",
+              "global": true
+            }
+          ],
+          "configuration": {}
+        },
+        "host": {
+          "methods": [
+            {
+              "id": "wait-for-phrase",
+              "title": "Wait for a phrase",
+              "description": "Makes an open live transcription wait for a wake word: it transcribes and publishes nothing until one of the phrases is heard, then what is said after it, in the same breath too. Takes { id: string, phrases: string[] }: the id live() answers with, and 1 to 8 phrases of English words, each at most 60 letters; two words or more are told apart from other talk far better than one. Answers once it waits. Publishes one message, { phrase: string, atMs: number }, the phrase heard and when it was over in milliseconds of the live transcription's audio, and ends; wait again for the next one. Ending the subscription sooner leaves the live transcription silent, never transcribing, and ends it unless it waits again within 10 seconds. A wait that is lost, or whose settings change, ends the live transcription with a Failure that is retriable: open it again and wait. Unavailable when Transcription has no live transcription with the id open."
+            },
+            {
+              "id": "serve-phrases",
+              "title": "Serve waits for a phrase",
+              "description": "Called by Transcription's own transcriber for each live transcription it has open. Takes { id: string }, and publishes what to wait for."
+            },
+            {
+              "id": "report-phrase",
+              "title": "Report on a wait for a phrase",
+              "description": "Called by Transcription's own transcriber: that it waits, cannot, or has heard a phrase. Takes { id: string, wait: number, kind: 'waiting' | 'refused' | 'heard' } and what belongs to each. Answers {}."
+            }
+          ]
+        },
+        "worker": {
+          "speechTranscriber": {
+            "title": "Transcription",
+            "description": "Transcribes English on the worker it runs on, with the model chosen on Transcription's configuration view, Whisper base.en by default, settling each thing said once you pause."
+          }
+        }
+      }
     }
   ]
 }
