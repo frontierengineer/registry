@@ -152,6 +152,22 @@
           "filesystem"
         ]
       }
+    },
+    {
+      "id": "github.com/frontierengineer/application-whiteboard",
+      "title": "Whiteboard",
+      "description": "Diagrams a person and an Agent draw together: a whiteboard is a text file of boxes and lines, laid out by itself, and what either changes shows for the other as it happens.",
+      "color": "#4f46e5",
+      "latest": {
+        "hash": "9e7bc1084b1d220f93c445f23f8f69247dafde08",
+        "listedAt": "2026-12-24T18:54:55.000Z",
+        "flags": [
+          "network",
+          "processes",
+          "dynamic code",
+          "obfuscation"
+        ]
+      }
     }
   ]
 }

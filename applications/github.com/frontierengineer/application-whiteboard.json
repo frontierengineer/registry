@@ -1,0 +1,70 @@
+{
+  "id": "github.com/frontierengineer/application-whiteboard",
+  "repository": "https://github.com/frontierengineer/application-whiteboard",
+  "repositoryId": 1510515788,
+  "unpublished": false,
+  "releases": [
+    {
+      "hash": "9e7bc1084b1d220f93c445f23f8f69247dafde08",
+      "sourceSha256": "67bfac247b8f8014ae8fd598f291498a8405f86323bd655265593cab43c7519e",
+      "listedAt": "2026-12-24T18:54:55.000Z",
+      "flags": [
+        "network",
+        "processes",
+        "dynamic code",
+        "obfuscation"
+      ],
+      "platformBuild": "06eb07cfa76521e4672f71692c3bf1460b36c969",
+      "contributions": {
+        "id": "github.com/frontierengineer/application-whiteboard",
+        "title": "Whiteboard",
+        "color": "#4f46e5",
+        "description": "Diagrams a person and an Agent draw together: a whiteboard is a text file of boxes and lines, laid out by itself, and what either changes shows for the other as it happens.",
+        "surface": {
+          "panels": [
+            {
+              "id": "board",
+              "title": "Whiteboard",
+              "description": "Shows a .whiteboard file and edits it",
+              "icon": [
+                {
+                  "d": "M3 5h7v5H3z",
+                  "kind": "outline"
+                },
+                {
+                  "d": "M14 14h7v5h-7z",
+                  "kind": "outline"
+                },
+                {
+                  "d": "M10 7.5h4a2 2 0 0 1 2 2V14",
+                  "kind": "outline"
+                }
+              ],
+              "minWidth": 480,
+              "minHeight": 320
+            }
+          ],
+          "fileEditors": [
+            {
+              "id": "board",
+              "title": "Whiteboard",
+              "panelId": "board",
+              "filenamePatterns": [
+                "*.whiteboard"
+              ]
+            }
+          ]
+        },
+        "agents": {
+          "skills": [
+            {
+              "id": "whiteboard",
+              "title": "Whiteboards",
+              "directory": "skills/whiteboard"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
