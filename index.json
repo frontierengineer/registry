@@ -57,8 +57,8 @@
       "description": "One wall, the same on every screen. Move a tile on one computer and it moves on the others as you do it. No account is needed: a device joins with a code.",
       "color": "#8b5cf6",
       "latest": {
-        "hash": "ad9b1ccd448dc2f6ee74cfc052b2e39f913a573b",
-        "listedAt": "2026-12-22T19:57:52.000Z",
+        "hash": "c8641ae3f89399e25789b52804b82d16180804b9",
+        "listedAt": "2026-12-24T18:20:23.000Z",
         "flags": [
           "processes"
         ]
