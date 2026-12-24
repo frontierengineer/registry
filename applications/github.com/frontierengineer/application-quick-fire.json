@@ -1,0 +1,97 @@
+{
+  "id": "github.com/frontierengineer/application-quick-fire",
+  "repository": "https://github.com/frontierengineer/application-quick-fire",
+  "repositoryId": 1507829135,
+  "unpublished": false,
+  "releases": [
+    {
+      "hash": "9200c85279d87eb9ff7f29e0c308e03e0e3bad91",
+      "sourceSha256": "1e7b68fc9618df7cb5be094fbaf1cba640241aff4e28eb3586da44af3cf281fb",
+      "listedAt": "2026-12-24T18:20:17.000Z",
+      "flags": [],
+      "platformBuild": "06eb07cfa76521e4672f71692c3bf1460b36c969",
+      "contributions": {
+        "id": "github.com/frontierengineer/application-quick-fire",
+        "title": "Quick Fire",
+        "color": "#f59e0b",
+        "description": "One press, or the wake word, then a question typed or said, and the answer at once. Nothing is asked in between: the runtime, the worker and the model that answer, and whether questions are typed or said, are chosen once on its configuration view.",
+        "sessions": {
+          "visibility": "private"
+        },
+        "surface": {
+          "actions": [
+            {
+              "id": "ask",
+              "title": "Ask a question",
+              "description": "Opens Quick Fire on this Surface, where a question typed or said is answered at once, for a person only."
+            },
+            {
+              "id": "listen",
+              "title": "Turn the wake word on or off",
+              "description": "Starts or stops listening for Quick Fire's wake word on this Surface, for a person only, and keeps the choice for its next start."
+            }
+          ],
+          "badges": [
+            {
+              "id": "quick-fire",
+              "title": "Quick Fire",
+              "icon": [
+                {
+                  "d": "M13 2 4.5 13.5H11L10 22l8.5-11.5H12z",
+                  "kind": "outline"
+                }
+              ],
+              "description": "Asks a question, answered at once, and is highlighted while this Surface listens for the wake word.",
+              "actionId": "ask"
+            }
+          ],
+          "modals": [
+            {
+              "id": "ask",
+              "title": "Quick Fire"
+            }
+          ],
+          "keybindings": [
+            {
+              "chord": "cmd+alt+space",
+              "actionId": "ask",
+              "global": true,
+              "forward": true
+            }
+          ],
+          "configuration": {},
+          "start": {}
+        },
+        "host": {
+          "methods": [
+            {
+              "id": "prepare",
+              "title": "Prepare",
+              "description": "Called by Quick Fire's own Surface part as its Modal opens: starts the private Session that will answer that Surface's next question, so the answer comes sooner. Takes { surfaceId: string }. Answers {} at once."
+            },
+            {
+              "id": "ask",
+              "title": "Ask",
+              "description": "Asks one question in a Surface's conversation, on a private Session with no project that lasts until the conversation is closed: on the runtime, worker and model chosen on Quick Fire's configuration view, or with none chosen the first runtime that is ready on a connected worker. Takes { surfaceId: string, question: string of 1 to 8000 characters, spoken?: boolean }: spoken tells the agent its answer is read aloud. Answers {} once the agent has the question; the answer comes to whoever follows the Surface. Unavailable when no runtime is ready, or its Session cannot start, in Frontier's words."
+            },
+            {
+              "id": "heard",
+              "title": "Heard",
+              "description": "Called by Quick Fire's own Surface part while a question is being said: takes { surfaceId: string, listening: boolean, text?: string }, what was heard so far, shown to whoever follows the Surface. Answers {}."
+            },
+            {
+              "id": "close",
+              "title": "Close",
+              "description": "Ends a Surface's conversation: its Session is ended and its questions and answers forgotten. Takes { surfaceId: string }. Answers {}."
+            },
+            {
+              "id": "follow",
+              "title": "Follow",
+              "description": "Publishes how a Surface's conversation stands, now and each time it changes, whole each time: { state: { phase: 'idle' | 'listening' | 'starting' | 'answering' | 'answered' | 'failed', heard: string, turns: { question: string, answer: string, spoken: boolean }[], problem: string | null, conversation: number, requests: { requestId, callId, title, toolKind, options }[], session: string | null } }; conversation counts the conversations closed there, and requests are what the agent of that session waits to be allowed. Takes { surfaceId: string }."
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -76,6 +76,17 @@
       }
     },
     {
+      "id": "github.com/frontierengineer/application-quick-fire",
+      "title": "Quick Fire",
+      "description": "One press, or the wake word, then a question typed or said, and the answer at once. Nothing is asked in between: the runtime, the worker and the model that answer, and whether questions are typed or said, are chosen once on its configuration view.",
+      "color": "#f59e0b",
+      "latest": {
+        "hash": "9200c85279d87eb9ff7f29e0c308e03e0e3bad91",
+        "listedAt": "2026-12-24T18:20:17.000Z",
+        "flags": []
+      }
+    },
+    {
       "id": "github.com/frontierengineer/application-speech",
       "title": "Speech",
       "description": "Speaks text aloud on your own workers, with nothing sent anywhere else: Kokoro speaks English in 28 voices, with a choice of models. Choose it in the Speech tab of Settings; it downloads its model to the worker it runs on the first time, about 366 MB, or 155 MB for the smaller one.",
