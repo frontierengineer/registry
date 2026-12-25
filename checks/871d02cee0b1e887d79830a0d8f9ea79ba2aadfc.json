@@ -1,0 +1,7 @@
+{
+  "repository": "https://github.com/frontierengineer/application-claude-code",
+  "commitHash": "871d02cee0b1e887d79830a0d8f9ea79ba2aadfc",
+  "outcome": "rejected",
+  "reason": "translations.json: the token \"contributions.title\" is missing from the language \"en\", which other languages have",
+  "checkedAt": "2026-12-25T05:42:13.000Z"
+}
