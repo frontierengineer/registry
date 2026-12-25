@@ -1,0 +1,7 @@
+{
+  "repository": "https://github.com/frontierengineer/application-onboarding",
+  "commitHash": "0d63a0c41b06e42408ee43a0c302108cf9a5627a",
+  "outcome": "rejected",
+  "reason": "translations.json: the token \"contributions.title\" is missing from the language \"en\", which other languages have",
+  "checkedAt": "2026-12-25T05:42:26.000Z"
+}
