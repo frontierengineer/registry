@@ -13,6 +13,7 @@ import { listingChangeOf } from '../lib/listing.mjs';
 import { identityOfRepository } from '../lib/identity.mjs';
 import { recordVerdict } from '../lib/record.mjs';
 import { flagsOf, packagesProblem, secretIn } from '../lib/scan.mjs';
+import { translationsProblem } from '../lib/translations.mjs';
 import { squattedOn } from '../lib/typosquat.mjs';
 import { contributionsText, emptyRegistry, fakeGitHub, repositories } from './fixtures.mjs';
 
@@ -349,7 +350,21 @@ test('a publisher\'s .npmrc never reaches npm: one that would refuse the install
   assert.notEqual(honoured.status, 0, 'the probe .npmrc changes what npm does when it is read');
   assert.match(`${honoured.stderr}${honoured.stdout}`, /EBADENGINE|engine/i);
 
-  const built = await buildApplication(source);
+  const built = await buildApplication(source, {});
   assert.equal(built.problem, undefined, built.problem);
   assert.equal(existsSync(join(source, '.npmrc')), false);
+});
+
+test('translations are taken as Frontier takes them: names of contributions.json without English, plural forms, and nothing missing', () => {
+  const contributions = { title: 'Notes', surface: { deckPresets: [{ id: 'main', title: 'Main', layout: { children: [{ target: 'Page' }] } }], actions: [{ id: 'go', title: 'Go', input: [{ key: 'to', label: 'To', choices: [{ value: 'a', label: 'A' }] }] }] } };
+  const names = { 'contributions.title': 'x', 'contributions.deckPresets.main.title': 'x', 'contributions.deckPresets.main.targets.Page.title': 'x', 'contributions.actions.go.title': 'x', 'contributions.actions.go.input.to.label': 'x', 'contributions.actions.go.input.to.choices.a.label': 'x' };
+  const en = { hello: 'Hello {name}', notes: { one: '{count} note', other: '{count} notes' } };
+  const ja = { hello: '{name}', notes: { other: '{count}' }, ...names };
+  const taken = (value) => translationsProblem(value, contributions) === null;
+  assert.equal(translationsProblem({ en, ja }, contributions), null);
+  assert.ok(taken({ en, ja: { hello: '{name}', notes: '{count}' } }));
+  const { 'contributions.title': _title, ...fewer } = ja;
+  const { hello: _hello, ...without } = ja;
+  for (const refused of [{ en: { ...en, 'contributions.title': 'x' }, ja }, { en, ja: fewer }, { en, ja: without }, { en, ja: { ...ja, 'contributions.panels.gone.title': 'x' } },
+    { en, ja: { ...ja, hello: '{other}' } }, { en, ja: { ...ja, notes: en.notes } }, { en, ja: { ...ja, hello: 1 } }, { en, 'not a tag': en }, []]) assert.ok(!taken(refused), JSON.stringify(refused));
 });

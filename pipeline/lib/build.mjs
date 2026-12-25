@@ -11,6 +11,7 @@ import { spawnSync } from 'node:child_process';
 import { existsSync, readFileSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
 import * as esbuild from 'esbuild';
+import { translationsProblem } from './translations.mjs';
 
 const KINDS = ['host', 'worker', 'surface'];
 const EXTENSIONS = ['.ts', '.tsx'];
@@ -36,7 +37,7 @@ function optionsFor(kind, sourcePath, text) {
   return { ...common, platform: 'node', target: 'node20', banner: { js: REQUIRE_FOR_COMMONJS_PACKAGES } };
 }
 
-function translationsOf(sourcePath) {
+function translationsOf(sourcePath, contributions) {
   const path = join(sourcePath, 'translations.json');
   if (!existsSync(path)) return { text: '{}' };
   let value;
@@ -45,15 +46,8 @@ function translationsOf(sourcePath) {
   } catch (failure) {
     return { problem: `translations.json is not JSON: ${failure.message}` };
   }
-  const isTexts = (texts) => typeof texts === 'object' && texts !== null && !Array.isArray(texts) && Object.values(texts).every((text) => typeof text === 'string');
-  if (typeof value !== 'object' || value === null || Array.isArray(value) || !Object.values(value).every(isTexts)) {
-    return { problem: 'translations.json is not an object of languages, each an object of tokens to text' };
-  }
-  const tokens = [...new Set(Object.values(value).flatMap((texts) => Object.keys(texts)))];
-  for (const [language, texts] of Object.entries(value)) {
-    const missing = tokens.find((token) => !Object.hasOwn(texts, token));
-    if (missing !== undefined) return { problem: `translations.json: the token "${missing}" is missing from the language "${language}", which other languages have` };
-  }
+  const problem = translationsProblem(value, contributions);
+  if (problem !== null) return { problem };
   return { text: JSON.stringify(value) };
 }
 
@@ -61,13 +55,13 @@ const located = (message) => (message.location ? `${message.location.file}:${mes
 
 /** Installs the packages and builds every Bundle. Answers { bundles } (the
  *  JavaScript of each, for the scan) or { problem } in the compiler's words. */
-export async function buildApplication(sourcePath) {
+export async function buildApplication(sourcePath, contributions) {
   if (existsSync(join(sourcePath, 'package.json'))) {
     rmSync(join(sourcePath, '.npmrc'), { recursive: true, force: true });
     const installed = spawnSync('npm', ['ci', '--ignore-scripts', '--no-audit', '--no-fund', '--loglevel=error'], { cwd: sourcePath, encoding: 'utf8', env: { ...process.env, npm_config_ignore_scripts: 'true' } });
     if (installed.status !== 0) return { problem: `npm ci failed: ${(installed.stderr || installed.stdout || '').trim().split('\n').slice(0, SHOWN_ERRORS).join(' ')}` };
   }
-  const translations = translationsOf(sourcePath);
+  const translations = translationsOf(sourcePath, contributions);
   if (translations.problem !== undefined) return { problem: translations.problem };
   const bundles = [];
   const errors = [];

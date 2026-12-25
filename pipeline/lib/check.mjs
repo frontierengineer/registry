@@ -155,7 +155,7 @@ export async function checkListing({ root, changes, listingText, author, github,
     const secret = secretIn(texts);
     if (secret !== null) return rejected(`it holds ${secret}; revoke it, remove it from the repository and publish again`, listing);
 
-    const built = await buildApplication(source);
+    const built = await buildApplication(source, contributions);
     if (built.problem !== undefined) return rejected(built.problem, listing);
 
     const archive = await sourceSha256Of(listing.id, listing.commit, archiveFor);
