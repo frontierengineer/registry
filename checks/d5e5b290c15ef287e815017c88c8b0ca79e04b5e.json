@@ -1,0 +1,7 @@
+{
+  "repository": "https://github.com/frontierengineer/application-transcription",
+  "commitHash": "d5e5b290c15ef287e815017c88c8b0ca79e04b5e",
+  "outcome": "rejected",
+  "reason": "translations.json: the token \"contributions.title\" is missing from the language \"en\", which other languages have",
+  "checkedAt": "2026-12-25T05:42:34.000Z"
+}
