@@ -103,7 +103,7 @@ The checks run in this order, and the first one that fails refuses the listing a
 12. **It builds.** The pipeline builds the Application exactly as the Host does:
     - `npm ci`, with install scripts off and the repository's own `.npmrc` removed first;
     - esbuild bundles each `host`, `worker` and `surface` entry with the Host's options;
-    - `translations.json` must be complete.
+    - `translations.json` must be complete: every language holds every token, with the plural forms it picks. The English texts of `contributions.json` stay there; a language that translates one of them translates them all.
 
     The pipeline does not type-check, and it runs none of the Application's code or tests.
 13. **Its source can be pinned.** The pipeline downloads the commit's source archive from GitHub and records the source digest of its files as the Release's `sourceSha256`. An archive holding a link is refused, since Frontier installs none. When the archive cannot be downloaded, the check cannot finish and nothing is listed; it runs again when the pull request is reopened.
