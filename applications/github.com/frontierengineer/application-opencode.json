@@ -354,6 +354,53 @@
           }
         }
       }
+    },
+    {
+      "hash": "5d8d675d059e2b505c82e15d616efb3877bb345c",
+      "sourceSha256": "b6d7db9640b6c14b6c1d00db11312c8ef4a0f39b4827b68565e8d2607e4ad540",
+      "listedAt": "2026-12-26T19:09:44.000Z",
+      "flags": [
+        "network",
+        "processes",
+        "filesystem"
+      ],
+      "platformBuild": "9a0f4ee6983264b7a81cae634177a53f0fa8e570",
+      "contributions": {
+        "id": "github.com/frontierengineer/application-opencode",
+        "title": "OpenCode",
+        "color": "#4c6ef5",
+        "description": "Runs OpenCode as an agent on your workers. OpenCode works with its free models at once, and with your own model providers once you sign in to them on a worker.",
+        "surface": {
+          "configuration": {}
+        },
+        "worker": {
+          "runtime": {
+            "title": "OpenCode",
+            "options": [
+              {
+                "type": "text",
+                "key": "frontierTools",
+                "label": "Frontier tools",
+                "description": "The only Frontier tools the agent is given, by name, separated by commas, such as open_page, call_method; left empty, it is given all of them, or none when it is confined."
+              },
+              {
+                "type": "boolean",
+                "key": "confined",
+                "label": "Confined to its directory",
+                "description": "The agent gets no shell, no edits, no web and no Skills, reads only files in the directory it runs in, and has only the Frontier tools named.",
+                "default": false
+              },
+              {
+                "type": "boolean",
+                "key": "withoutPersonalSetup",
+                "label": "Leave out your own setup",
+                "description": "The agent is not given your own OpenCode instructions, skills or configuration, and its home folder is an empty one, while Frontier's Skills are still given to it unless it is confined.",
+                "default": false
+              }
+            ]
+          }
+        }
+      }
     }
   ]
 }

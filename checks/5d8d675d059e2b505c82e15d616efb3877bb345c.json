@@ -1,7 +1,7 @@
 {
   "repository": "https://github.com/frontierengineer/application-opencode",
   "commitHash": "5d8d675d059e2b505c82e15d616efb3877bb345c",
-  "outcome": "rejected",
-  "reason": "translations.json: the token \"contributions.title\" is missing from the language \"en\", which other languages have",
-  "checkedAt": "2026-12-25T05:42:22.000Z"
+  "outcome": "listed",
+  "reason": "",
+  "checkedAt": "2026-12-26T19:09:44.000Z"
 }
