@@ -1,7 +1,7 @@
 {
   "repository": "https://github.com/frontierengineer/application-codex",
   "commitHash": "6eec983beffaf807b26acd36608d6d02de0d6e41",
-  "outcome": "rejected",
-  "reason": "translations.json: the token \"contributions.title\" is missing from the language \"en\", which other languages have",
-  "checkedAt": "2026-12-25T05:42:10.000Z"
+  "outcome": "listed",
+  "reason": "",
+  "checkedAt": "2026-12-26T19:09:39.000Z"
 }
