@@ -1,7 +1,7 @@
 {
   "repository": "https://github.com/frontierengineer/application-git-provisioner",
   "commitHash": "e19112b1f783b87dd03847f392776f088888a393",
-  "outcome": "rejected",
-  "reason": "translations.json: the token \"contributions.title\" is missing from the language \"en\", which other languages have",
-  "checkedAt": "2026-12-25T05:42:22.000Z"
+  "outcome": "listed",
+  "reason": "",
+  "checkedAt": "2026-12-26T19:09:51.000Z"
 }
