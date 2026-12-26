@@ -1,7 +1,7 @@
 {
   "repository": "https://github.com/frontierengineer/application-chat",
   "commitHash": "bf1d209a8471f3fc2f4ad3ecc7a646f6dabecd6e",
-  "outcome": "rejected",
-  "reason": "translations.json: the token \"contributions.title\" is missing from the language \"en\", which other languages have",
-  "checkedAt": "2026-12-25T05:42:09.000Z"
+  "outcome": "listed",
+  "reason": "",
+  "checkedAt": "2026-12-26T19:09:43.000Z"
 }
