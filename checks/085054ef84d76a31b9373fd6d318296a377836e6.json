@@ -1,7 +1,7 @@
 {
   "repository": "https://github.com/frontierengineer/application-terminal",
   "commitHash": "085054ef84d76a31b9373fd6d318296a377836e6",
-  "outcome": "rejected",
-  "reason": "translations.json: the token \"contributions.title\" is missing from the language \"en\", which other languages have",
-  "checkedAt": "2026-12-25T05:42:37.000Z"
+  "outcome": "listed",
+  "reason": "",
+  "checkedAt": "2026-12-26T19:09:53.000Z"
 }
