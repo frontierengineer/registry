@@ -263,6 +263,62 @@
           }
         }
       }
+    },
+    {
+      "hash": "e8a6507afaa25ca5a692dc0d2a1f83b1aab99e3a",
+      "sourceSha256": "1152a1a518ccfac7f87be2824ebb2f6c96170823ab6038c3ae5b46dc744e0e25",
+      "listedAt": "2026-12-26T19:09:54.000Z",
+      "flags": [
+        "network",
+        "processes",
+        "filesystem",
+        "dynamic code"
+      ],
+      "platformBuild": "9a0f4ee6983264b7a81cae634177a53f0fa8e570",
+      "contributions": {
+        "id": "github.com/frontierengineer/application-speech",
+        "title": "Speech",
+        "color": "#f97316",
+        "description": "Speaks text aloud on your own workers, with nothing sent anywhere else: Kokoro speaks English in 28 voices, with a choice of models. Choose it in the Speech tab of Settings; it downloads its model to the worker it runs on the first time, about 366 MB, or 155 MB for the smaller one.",
+        "surface": {
+          "panels": [
+            {
+              "id": "activity",
+              "title": "Speech activity",
+              "description": "What Kokoro does on each worker it runs on, as it speaks: each utterance's text, pieces, renders and audio, timed from its start, with how soon its first audio came and any step slow enough to be heard.",
+              "icon": [
+                {
+                  "d": "M3 12h2M7 8v8M11 5v14M15 9v6M19 11v2",
+                  "kind": "outline"
+                }
+              ],
+              "minWidth": 320,
+              "minHeight": 240
+            }
+          ],
+          "configuration": {}
+        },
+        "host": {
+          "methods": [
+            {
+              "id": "follow-levels",
+              "title": "Follow an utterance's levels",
+              "description": "Publishes how loud an utterance is and where in its sound the loudness lies, for a view that moves with the voice. Takes { id: string }, the id that speak() answers with. Each message is { frameMs: number, fromMs: number, loudness: number[], bands: number[][], last: boolean }: from fromMs of the utterance's audio on, a frame for every frameMs of it, with its loudness and its 8 bands, lowest first, each a number from 0, silent, to 1, as loud as the voices get. The first message is everything so far, and they come ahead of what is heard, so keep to the utterance's started, paused and resumed events. Ends after the message whose last is true. Unavailable when Speech has not spoken an utterance with the id lately."
+            },
+            {
+              "id": "report-levels",
+              "title": "Report an utterance's levels",
+              "description": "Called by Speech's own synthesizer as it speaks. Takes { id: string, fromMs: number, loudness: number[], bands: number[][], last: boolean }, the frames that follow those reported before. Answers {}."
+            }
+          ]
+        },
+        "worker": {
+          "speechSynthesizer": {
+            "title": "Kokoro",
+            "description": "Speaks English with Kokoro on the worker it runs on, in 20 American and 8 British voices, a sentence at a time, with the model chosen on Speech's configuration view."
+          }
+        }
+      }
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "repository": "https://github.com/frontierengineer/application-speech",
   "commitHash": "e8a6507afaa25ca5a692dc0d2a1f83b1aab99e3a",
-  "outcome": "rejected",
-  "reason": "translations.json: the token \"contributions.title\" is missing from the language \"en\", which other languages have",
-  "checkedAt": "2026-12-25T05:42:31.000Z"
+  "outcome": "listed",
+  "reason": "",
+  "checkedAt": "2026-12-26T19:09:54.000Z"
 }
